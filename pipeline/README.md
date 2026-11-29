@@ -10,7 +10,7 @@ Niche: real mysteries, dark history, unexplained phenomena, UFO/UAP, vanishings,
 - Visual change every 1.5-2 s; camera always moving; word-by-word captions (Montserrat Black, key words amber, danger words red).
 - Open loop around the 60 % mark; end with an either-or question that becomes the pinned comment.
 - Candle outro, about 3-5 s (follow hook, Vishal 26 Nov 2026 - subscribers are the weak spot): teaser
-  "CASE FILE <n+1>: <next topic, one strange detail>" + "DROPS TONIGHT" (or "DROPS TOMORROW" for the 22:30 video), then
+  "CASE FILE <n+1>: <next topic, one strange detail>" + "DROPS TOMORROW" on the 19:30 video (next one is 06:30) or "DROPS TONIGHT" on the 06:30 video (next one is 19:30), then
   "FOLLOW SO YOU DON'T MISS IT." The narrator says the last line too. Keep it under 4 s.
 - Title: hook first, under 60-70 chars, then "| Ep 0NN #tag #shorts". Never start with "EPISODE".
   The title MUST carry one impossible, specific detail - a number, size or object you can picture
@@ -24,8 +24,8 @@ Niche: real mysteries, dark history, unexplained phenomena, UFO/UAP, vanishings,
   where that is the truth. Never invent quotes, numbers or dates. Never present a recreation as real footage or a real recording.
 - Each episode gets its OWN visual style that matches the story (ep011: deep-ocean sonar + spectrogram; ep012: military thermal camera HUD).
   Reuse the engine, not the look.
-- Content mix (Vishal, 24 Nov 2026: "a mix, not just one niche"): rotate 6 lanes. The 3 videos of a run come from 3 DIFFERENT lanes,
-  and every 2 runs cover all 6. Lanes: (1) Myths & legends (creatures, curses, folklore; told as legend + the real origin),
+- Content mix (Vishal, 24 Nov 2026: "a mix, not just one niche"): rotate 6 lanes. The 2 videos of a run come from 2 DIFFERENT lanes,
+  and every 3 runs cover all 6. Lanes: (1) Myths & legends (creatures, curses, folklore; told as legend + the real origin),
   (2) Horror / creepy true cases (unsettling real events, haunted places as "claimed"), (3) UFOs / UAP & space signals,
   (4) Conspiracies (the claim vs the evidence; documented real ones like MKUltra/Northwoods say so; never present a false one as true),
   (5) Sci-fi but real (real science that sounds like sci-fi), (6) Unsolved / vanished / dark history.
@@ -107,6 +107,7 @@ Fonts used (present in the workspace): Montserrat[wght].ttf, Anton-Regular.ttf, 
    never reply to spam or abuse (leave those for Vishal). Heart good comments.
 
 ## Daily slots (IST, Vishal's schedule; audience mostly US + India)
-- Each daily run starts at 18:29 IST. Video 1 -> 19:30 IST same day, video 2 -> 22:30 IST same day, video 3 -> 06:30 IST next day.
-- Steady state is 3 posts a day at 06:30, 19:30 and 22:30 IST.
+- CHANGED 29 Nov 2026 (Vishal): TWO videos a day, not three. The 22:30 slot is retired.
+- Each daily run starts at 18:29 IST and builds 2 videos. Video 1 -> 19:30 IST same day, video 2 -> 06:30 IST next day.
+- Steady state is 2 posts a day at 06:30 and 19:30 IST (always at least 3 h apart).
 - OVERRIDE for the batch started by hand on 2026-11-24 (Ep 014-016): Ep 014 as soon as approved (19:30 slot), Ep 015 at 22:30 IST on 2026-11-24, Ep 016 at 06:30 IST on 2026-11-25. This replaces any other times given for that batch.
