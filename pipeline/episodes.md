@@ -55,6 +55,7 @@ Tip: works in the built-in browser only when the pane is wide (about 750 px or m
 Note: the vidIQ free plan allows 3 YouTube uploads per day (resets 08:00 UTC = 13:30 IST). Publishing a scheduled YouTube draft counts as that day's upload, so publish at most 3 YouTube destinations per Pacific day.
 
 ## Teased next
+- From 29 Nov 2026 outros no longer tease the next topic (only "Follow for episode 0NN"). The Lead Masks promise below is the LAST teased topic: make it as the next episode, then pick topics freely.
 - Ep 021 (numbering shifted by one; the Krampus video's outro says EPISODE 020) is promised in the Krampus episode's outro: the Lead Masks case (Niterói, Brazil, 1966): two men found dead on a hill wearing lead masks ("Next: two men found dead, wearing lead masks"). Fact-check names, date and the note before scripting.
 
 ## Reserved
