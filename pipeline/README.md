@@ -106,6 +106,15 @@ Fonts used (present in the workspace): Montserrat[wght].ttf, Anton-Regular.ttf, 
    often ending with a question back ("Right? The hole is still there, welded shut. Would you go down it?"). Never argue,
    never reply to spam or abuse (leave those for Vishal). Heart good comments.
 
+## Usage budget (Vishal, 29 Nov 2026: each run must use as little of his Claude limit as possible, without lowering quality)
+- Start from the last episode's scripts in examples/ and change only what the story needs; never write the engine from scratch.
+- Research: at most 3-4 web searches per topic; read only the parts of pages you need. No vidIQ research calls unless credits allow and it matters.
+- Look at images sparingly: ONE small contact sheet (about 1300 px wide) before the full render, ONE after encoding. No repeated full-size screenshots.
+- Render once: test 3-4 single frames at low res first, then a single full render. Re-render only the broken segment if something is wrong.
+- Do work in a few large shell commands, not many tiny ones; keep command output short (tail/grep, no file dumps).
+- Do not read big files whole (logs, JSON, HTML); grep for what you need.
+- No subagents. Keep messages to Vishal short.
+
 ## Daily slots (IST, Vishal's schedule; audience mostly US + India)
 - CHANGED 29 Nov 2026 (Vishal): TWO videos a day, not three. Slots are 13:00 and 19:30 IST; the 06:30 and 22:30 slots are retired.
 - Each daily run starts at 18:29 IST and builds 2 videos. Video 1 -> 19:30 IST same day, video 2 -> 13:00 IST next day.
