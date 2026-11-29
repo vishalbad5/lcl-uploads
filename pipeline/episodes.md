@@ -41,6 +41,8 @@ Tip: works in the built-in browser only when the pane is wide (about 750 px or m
 | Syy_z2mx4Ak (Ep 018 Centralia, live 25 Nov 22:30) | Would you stay above it... or leave forever? 👇 | yes |
 | YNwfgNXMZdY (Ep 019 UFO files, live 26 Nov 06:30) | Simple mistakes… or something we still can't identify? 👇 | yes |
 | UnHSZeYBp9k (Ep 020 Krampus, live 26 Nov 19:30) | Just a costume… or something older that never left? 👇 | yes |
+| 6twr26OlhDc (Ep 021 Lead Masks, live 29 Nov ~19:25) | Poison… or the signal they were waiting for? 👇 | yes |
+| X-DmURLNZsw (Ep 022 Toxic Lady, scheduled 30 Nov 13:00) | Mass hysteria… or a poison in her blood? 👇 | no |
 | (Ep 014, uploaded by hand, ID not logged) | Fate… or pure luck? 👇 | yes (pinned by Vishal) |
 
 ## Built - awaiting approval
@@ -51,6 +53,8 @@ Tip: works in the built-in browser only when the pane is wide (about 750 px or m
 | 018 | Centralia, the town burning underground since 1962 (renumbered from 017 after Gef took 017; outro/thumbnail still show the old number) | 86b45e64-abde-4b3d-9837-4fe8377bb544 | LIVE: YT Syy_z2mx4Ak (custom thumbnail set 26 Nov), IG reel DgLBZAAM9SO, FB reel 1321614276772132 (posted by hand 26 Nov) | YouTube + Instagram + Facebook | Would you stay above it... or leave forever? 👇 |
 | 019 | Pentagon's 8th UFO/UAP file release (20 Nov 2026) (renumbered from 018) | 2350aa87-ae19-463b-a0b0-8f2d7226ab21 | LIVE: YT YNwfgNXMZdY (custom thumbnail set 26 Nov), IG live, FB reel posted by hand 26 Nov 10:11 | YouTube + Instagram + Facebook | Simple mistakes… or something we still can't identify? 👇 |
 | 020 | Krampus, the Christmas demon of the Alps (renumbered from 019) | 91aae358-341e-4ebd-b170-7b4807130aeb | LIVE: YT UnHSZeYBp9k (custom thumbnail set 26 Nov), IG reel DgNRW4uh96f, FB reel 1805485813846940 (posted by hand 29 Nov) | YouTube + Instagram + Facebook | Just a costume… or something older that never left? 👇 |
+| 021 | Lead Masks case (Niterói, Brazil, 1966) - built by the 29 Nov run (which then errored) | 492fe354-42fd-45da-bf4e-c5293f643588 | LIVE 29 Nov ~19:25 IST: YT 6twr26OlhDc (thumbnail NOT applied by vidIQ, to fix), IG posting via vidIQ; FB manual | YouTube + Instagram (Facebook manual) | Poison… or the signal they were waiting for? 👇 |
+| 022 | Gloria Ramirez, the Toxic Lady (Riverside, 1994) - built by the 29 Nov run; its outro still teases "Case file 023: the 90-day blackout" (old style) | da1d7bb8-6592-4057-9c4c-fd8fd9c1e920 | APPROVED + SCHEDULED 30 Nov 13:00 IST (YT X-DmURLNZsw with custom thumbnail set by hand, IG) | YouTube + Instagram (Facebook manual) | Mass hysteria… or a poison in her blood? 👇 |
 
 Note: the vidIQ free plan allows 3 YouTube uploads per day (resets 08:00 UTC = 13:30 IST). Publishing a scheduled YouTube draft counts as that day's upload, so publish at most 3 YouTube destinations per Pacific day.
 
@@ -59,7 +63,7 @@ Note: the vidIQ free plan allows 3 YouTube uploads per day (resets 08:00 UTC = 1
 - Ep 021 (numbering shifted by one; the Krampus video's outro says EPISODE 020) is promised in the Krampus episode's outro: the Lead Masks case (Niterói, Brazil, 1966): two men found dead on a hill wearing lead masks ("Next: two men found dead, wearing lead masks"). Fact-check names, date and the note before scripting.
 
 ## Reserved
-- (none) Gef was published as Ep 017 on 25 Nov. Next free episode number: 021. Slots already taken: 25 Nov 22:30, 26 Nov 06:30, 26 Nov 19:30.
+- (none) Gef was published as Ep 017 on 25 Nov. Next free episode number: 023. Slots already taken: 25 Nov 22:30, 26 Nov 06:30, 26 Nov 19:30.
 
 ## Idea bank (unused; pick by lane, see README content mix + scroll-stop test)
 Older ideas: Bloop follow-ups (Julia, Slow Down), Hansel and Gretel dark origin, Bradford 1858 poisoned sweets, Juliane Koepcke fall, Centralia fire (teased for Ep 017), Great Pyramid has no writing inside, room under the Sphinx (theory), Ring a Ring o' Roses myth, North Sentinel Island, Voynich manuscript, Flight 19, Ourang Medan legend, Somerton Man (named 2022), hearing your name when no one called, the Hum.
