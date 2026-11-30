@@ -1,3 +1,5 @@
+> FACEBOOK DROPPED (Vishal, 30 Nov 2026: no growth there). Post to YouTube + Instagram only. Do not post to Facebook, do not ask him to post it by hand, and do not mention Facebook in messages. This overrides any Facebook step anywhere else.
+
 # LAST CANDLE LEFT — daily Shorts pipeline
 
 Channel: LAST CANDLE LEFT (YouTube @lastcandleleft, channel ID UCWnVL9vYPRuEMpv_88284qQ). Owner: Vishal (calls Claude "Nyx").
