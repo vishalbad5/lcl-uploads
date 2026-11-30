@@ -1,5 +1,20 @@
 > FACEBOOK DROPPED (Vishal, 30 Nov 2026: no growth there). Post to YouTube + Instagram only. Do not post to Facebook, do not ask him to post it by hand, and do not mention Facebook in messages. This overrides any Facebook step anywhere else.
 
+> GROWTH RULES (Vishal approved 30 Nov 2026; based on Instagram data: Gef 1,282 views and Toxic Lady 1,263 views vs. under 170 for
+> everything else; 3,678 accounts reached but only 16 profile visits and 2 followers). These override older rules where they differ:
+> 1. CHARACTER-FIRST TOPICS: about 70 % of topics are about ONE strange person or creature with a "real or not?" twist
+>    (e.g. Kuchisake-onna, Bell Witch, Bridget Cleary, Mothman, Jersey Devil, Black Shuck, La Llorona, Nuckelavee).
+>    Places, objects and documents only as the minority. The first frame shows the creature/person, not a landscape.
+> 2. SERIES NAMES: every episode belongs to a named series shown small on screen in the first seconds and in the title/caption,
+>    e.g. "REAL MONSTERS #3", "CURSED PEOPLE #2", "UNSOLVED DEATHS #4", "SIGNALS #2". Keep a running count per series in episodes.md.
+> 3. TWO-PART CLIFFHANGERS: when a story genuinely has two halves, Part 1 ends on the cliffhanger and its end text says
+>    "PART 2 = EPISODE 0NN - FOLLOW"; Part 2 takes the next slot. Never tease a DIFFERENT topic.
+> 4. INSTAGRAM HASHTAGS: 3-5 tightly relevant hashtags only (not 8-12). The "Visuals recreated." line goes near the end of the caption.
+> 5. DEBATE COMMENT: the pinned comment is the either-or debate question ("Hoax or real? 👇" style). In the after-post pass,
+>    reply to every YouTube comment (warm, short, end with a question back).
+> 6. Weekly YouTube compilation (8-10 min, "10 Unsolved Mysteries..."): NOT built by the daily run (no source files kept).
+>    Nyx builds it on request in chat from Vishal's PC.
+
 # LAST CANDLE LEFT — daily Shorts pipeline
 
 Channel: LAST CANDLE LEFT (YouTube @lastcandleleft, channel ID UCWnVL9vYPRuEMpv_88284qQ). Owner: Vishal (calls Claude "Nyx").
