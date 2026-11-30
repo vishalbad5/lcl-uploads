@@ -5,17 +5,30 @@ Niche: real mysteries, dark history, unexplained phenomena, UFO/UAP, vanishings,
 
 ## Hard rules (owner's standing rules)
 - Every video AND every thumbnail is 9:16, 1080x1920, 30 fps.
-- 50-70 s total including the outro. Hook in the first 1.5 s: the strangest fact first, no title card, no date opener.
+- 50-70 s total (no separate outro card; see the loop rule). Hook in the first 1.5 s: the strangest fact first, no title card, no date opener.
   The first frame must already show the strange thing (it is the feed thumbnail).
 - Visual change every 1.5-2 s; camera always moving; word-by-word captions (Montserrat Black, key words amber, danger words red).
-- Open loop around the 60 % mark; end with an either-or question that becomes the pinned comment.
-- Candle outro, about 3 s (Vishal, 29 Nov 2026: do NOT tease the next topic or title any more): the card reads
-  "FOLLOW FOR EPISODE 0<n+1>" (plus the candle and "REAL STORIES. UNANSWERED QUESTIONS."), and the narrator says
-  "Follow for episode <n+1>." Nothing about what the next story is. Keep it under 4 s.
+- RETENTION + ENGAGEMENT RULES (Vishal approved 30 Nov 2026 - videos stall at ~1.2K because comments, follows and rewatches are weak):
+  1. LOOP ENDING, no separate outro card any more. The last spoken line must run straight back into the first line of the hook
+     (e.g. last line "...and the note said only one thing:" -> loops into the opening "Two men. Lead masks. A strange note.").
+     The final frame matches the first frame so the replay is seamless. Ep 021 (Lead Masks) got 128 % average viewed.
+     Over the last ~2 s, show on-screen text only (no voice): "FOLLOW FOR EPISODE 0<n+1>" with the small candle and
+     "REAL STORIES. UNANSWERED QUESTIONS." Still nothing about what the next story is (Vishal, 29 Nov).
+  2. COMMENT PROMPT EARLY: at about the 60 % mark the narrator asks the either-or question once, worded so people take a side,
+     and asks for a ONE-WORD answer ("Poison or signal? Comment one word."). The same question is the pinned comment.
+     Keep the open loop there too. Do not repeat the question at the very end (the ending is the loop).
+  3. TWO-PART STORIES: for the strongest topic of a run (when a story genuinely has two halves), make Part 1 + Part 2 as two
+     episodes in back-to-back slots. Part 1 ends on a real cliffhanger; its end text reads "PART 2 = EPISODE 0<n+1> - FOLLOW"
+     and the narrator may say "Part two is next." Titles: "... (Part 1)" / "... (Part 2)". Part 2 opens with a 2 s recap.
+     At most one two-parter per run; never stretch a thin story.
 - Title: hook first, under 60-70 chars, then "| Ep 0NN #tag #shorts". Never start with "EPISODE".
   The title MUST carry one impossible, specific detail - a number, size or object you can picture
   ("Only 9 Inches Wide", "Talked From Inside the Walls", "Struck by Lightning 7 Times"). The 26 Nov data: titles like that got
   1.2K+ views; plain story titles (Sodder, Flannan Isles, Hamelin) got under 200.
+  4. SEARCH WORDS (30 Nov): the title also carries 1-2 words people actually search ("unsolved mystery", "UFO footage",
+  "true story", "creepy", the place or person's name), and the description's first line repeats them naturally.
+  Example: "Found Dead in Lead Masks: Brazil's Unsolved Mystery | Ep 021 #shorts". Search is ~6 % of views now; it is
+  the only traffic that keeps coming for months.
 - Follow-ups to hits: when an episode passes 1,000 views, add 2 NEW related topics to the idea bank in episodes.md
   (same feel, different story - e.g. after Kola: Challenger Deep, Lake Vostok). Never a remake of the same story.
 - Description: first line is a keyword sentence; note "Visuals recreated for this video." (and "Sound recreated" if a sound is synthesized);
@@ -64,7 +77,7 @@ Fonts used (present in the workspace): Montserrat[wght].ttf, Anton-Regular.ttf, 
    Either way write voice_raw.wav and voice_meta.json {"total": sec, "phrases":[{"i","text","start","end","flags"}]}.
 3. `python3 ../lcl-uploads/pipeline/align_words.py` -> words.json (caption timing). Also note key word times for cues.
 4. Music + sound design in numpy (see examples/*_music.py): drone with a tension curve, pulses, risers into reveals,
-   impacts on hits, story-specific effects, candle bells in the outro. Write music.wav (48 kHz stereo).
+   impacts on hits, story-specific effects, a soft candle bell under the end text; the music must loop cleanly back to its own start. Write music.wav (48 kHz stereo).
 5. `sh ../lcl-uploads/pipeline/mix.sh` -> mix.wav (-14 LUFS, voice ducks the music).
 6. Visuals: render.py = engine_head.py + your scenes file + engine_tail.py (cat them together). The scenes file defines scene
    functions, the SC list [(start, end, fn)], and IMPACTS (times for shake/flash). Helpers: grad, snow (particles), glow_img,
