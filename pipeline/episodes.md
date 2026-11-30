@@ -55,6 +55,8 @@ Tip: works in the built-in browser only when the pane is wide (about 750 px or m
 | 020 | Krampus, the Christmas demon of the Alps (renumbered from 019) | 91aae358-341e-4ebd-b170-7b4807130aeb | LIVE: YT UnHSZeYBp9k (custom thumbnail set 26 Nov), IG reel DgNRW4uh96f, FB reel 1805485813846940 (posted by hand 29 Nov) | YouTube + Instagram + Facebook | Just a costume… or something older that never left? 👇 |
 | 021 | Lead Masks case (Niterói, Brazil, 1966) - built by the 29 Nov run (which then errored) | 492fe354-42fd-45da-bf4e-c5293f643588 | LIVE 29 Nov ~19:25 IST: YT 6twr26OlhDc (thumbnail NOT applied by vidIQ, to fix), IG posting via vidIQ; FB manual | YouTube + Instagram (Facebook manual) | Poison… or the signal they were waiting for? 👇 |
 | 022 | Gloria Ramirez, the Toxic Lady (Riverside, 1994) - built by the 29 Nov run; its outro still teases "Case file 023: the 90-day blackout" (old style) | da1d7bb8-6592-4057-9c4c-fd8fd9c1e920 | APPROVED + SCHEDULED 30 Nov 13:00 IST (YT X-DmURLNZsw with custom thumbnail set by hand, IG) | YouTube + Instagram (Facebook manual) | Mass hysteria… or a poison in her blood? 👇 |
+| 023 | ANITA radio pulses coming up out of the Antarctic ice (lane 5, little-known; Kokoro voice; loop ending) | 4858f3ec-488c-45a4-95e4-1942f52f4428 | DRAFT, planned 30 Nov 19:30 IST (will be overdue at approval) | YouTube + Instagram (Facebook manual) | Ice or particle? Comment one word 👇 · playlist: Real but Impossible |
+| 024 | Operation Northwoods, the real 1962 plan to fake attacks and blame Cuba (lane 4, little-known; Kokoro voice; loop ending) | 3b03814a-0e79-4d6d-ad68-ab5098880f22 | DRAFT, planned 1 Dec 13:00 IST | YouTube + Instagram (Facebook manual) | Would they have gone through with it? Yes or no 👇 · playlist: UFO & Conspiracy Files |
 
 Note: the vidIQ free plan allows 3 YouTube uploads per day (resets 08:00 UTC = 13:30 IST). Publishing a scheduled YouTube draft counts as that day's upload, so publish at most 3 YouTube destinations per Pacific day.
 
@@ -63,7 +65,7 @@ Note: the vidIQ free plan allows 3 YouTube uploads per day (resets 08:00 UTC = 1
 - Ep 021 (numbering shifted by one; the Krampus video's outro says EPISODE 020) is promised in the Krampus episode's outro: the Lead Masks case (Niterói, Brazil, 1966): two men found dead on a hill wearing lead masks ("Next: two men found dead, wearing lead masks"). Fact-check names, date and the note before scripting.
 
 ## Reserved
-- (none) Gef was published as Ep 017 on 25 Nov. Next free episode number: 023. Slots already taken: 25 Nov 22:30, 26 Nov 06:30, 26 Nov 19:30.
+- (none) Gef was published as Ep 017 on 25 Nov. Next free episode number: 025. Slots already taken: 25 Nov 22:30, 26 Nov 06:30, 26 Nov 19:30.
 
 ## Idea bank (unused; pick by lane, see README content mix + scroll-stop test)
 Older ideas: Bloop follow-ups (Julia, Slow Down), Hansel and Gretel dark origin, Bradford 1858 poisoned sweets, Juliane Koepcke fall, Centralia fire (teased for Ep 017), Great Pyramid has no writing inside, room under the Sphinx (theory), Ring a Ring o' Roses myth, North Sentinel Island, Voynich manuscript, Flight 19, Ourang Medan legend, Somerton Man (named 2022), hearing your name when no one called, the Hum.
