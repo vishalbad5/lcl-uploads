@@ -14,6 +14,9 @@ Niche: real mysteries, dark history, unexplained phenomena, UFO/UAP, vanishings,
      The final frame matches the first frame so the replay is seamless. Ep 021 (Lead Masks) got 128 % average viewed.
      Over the last ~2 s, show on-screen text only (no voice): "FOLLOW FOR EPISODE 0<n+1>" with the small candle and
      "REAL STORIES. UNANSWERED QUESTIONS." Still nothing about what the next story is (Vishal, 29 Nov).
+     HARD RULE (Vishal, 29 + 30 Nov 2026): NEVER tease or name the next episode's title or topic anywhere: not in the
+     voice, captions, end text, thumbnail, title, description, pinned comment or captions on IG/FB. Only "Follow for episode 0NN".
+     (A two-part story may say "Part 2 next" for the SAME story, which Vishal approved; never name a different topic.)
   2. COMMENT PROMPT EARLY: at about the 60 % mark the narrator asks the either-or question once, worded so people take a side,
      and asks for a ONE-WORD answer ("Poison or signal? Comment one word."). The same question is the pinned comment.
      Keep the open loop there too. Do not repeat the question at the very end (the ending is the loop).
