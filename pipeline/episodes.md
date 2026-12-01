@@ -17,6 +17,8 @@
 | 012 | Jellyfish UFO (Iraq 2017 / Alaska 2026) | 2026-11-24 | asVBmh5zb6o |
 | 013 | Flannan Isles lighthouse keepers (1900) | 2026-11-24 16:17 | aku9vJDSCok · IG reel DgHxiu9D5LC |
 | 017 | Gef the Talking Mongoose (Isle of Man, 1931) - built by hand in Blender on Vishal's PC | 2026-11-25 ~20:35 | tB4VHSPnsBY · IG reel DgK0eZ6JUWv · FB reel 1139780221988748 |
+| 023 | ANITA radio pulses | 4858f3ec-488c-45a4-95e4-1942f52f4428 | PUBLISHED (YT uXRRYGJWiVo, IG DgXnDM_iq6t) - moved to published table; still needs pin, audience, thumbnail check, playlist Real but Impossible | YouTube + Instagram | Ice or particle? Comment one word 👇 |
+| 024 | Operation Northwoods (1962) | 2026-12-01 13:00 (IG scheduled; YT live by then) | mJgHaF22OQY · IG reel DgZcle7OoOX |
 
 ## Pinned question comments (post from the channel + pin on YouTube; mark pinned when done)
 Tip: works in the built-in browser only when the pane is wide (about 750 px or more); use youtube.com/shorts/<id>, play the video muted so the side buttons load, open comments, post, then the comment's Action menu -> Pin -> confirm. Before posting, check the comment is not already there (no duplicates).
@@ -43,6 +45,8 @@ Tip: works in the built-in browser only when the pane is wide (about 750 px or m
 | UnHSZeYBp9k (Ep 020 Krampus, live 26 Nov 19:30) | Just a costume… or something older that never left? 👇 | yes |
 | 6twr26OlhDc (Ep 021 Lead Masks, live 29 Nov ~19:25) | Poison… or the signal they were waiting for? 👇 | yes |
 | X-DmURLNZsw (Ep 022 Toxic Lady, scheduled 30 Nov 13:00) | Mass hysteria… or a poison in her blood? 👇 | no |
+| uXRRYGJWiVo (Ep 023 ANITA) | Ice or particle? Comment one word 👇 | no |
+| mJgHaF22OQY (Ep 024 Northwoods) | Would they have gone through with it? Yes or no 👇 | no |
 | (Ep 014, uploaded by hand, ID not logged) | Fate… or pure luck? 👇 | yes (pinned by Vishal) |
 
 ## Built - awaiting approval
@@ -56,20 +60,26 @@ Tip: works in the built-in browser only when the pane is wide (about 750 px or m
 | 021 | Lead Masks case (Niterói, Brazil, 1966) - built by the 29 Nov run (which then errored) | 492fe354-42fd-45da-bf4e-c5293f643588 | LIVE 29 Nov ~19:25 IST: YT 6twr26OlhDc (thumbnail NOT applied by vidIQ, to fix), IG posting via vidIQ; FB manual | YouTube + Instagram (Facebook manual) | Poison… or the signal they were waiting for? 👇 |
 | 022 | Gloria Ramirez, the Toxic Lady (Riverside, 1994) - built by the 29 Nov run; its outro still teases "Case file 023: the 90-day blackout" (old style) | da1d7bb8-6592-4057-9c4c-fd8fd9c1e920 | APPROVED + SCHEDULED 30 Nov 13:00 IST (YT X-DmURLNZsw with custom thumbnail set by hand, IG) | YouTube + Instagram (Facebook manual) | Mass hysteria… or a poison in her blood? 👇 |
 | 023 | ANITA radio pulses coming up out of the Antarctic ice (lane 5, little-known; Kokoro voice; loop ending) | 4858f3ec-488c-45a4-95e4-1942f52f4428 | DRAFT, planned 30 Nov 19:30 IST (will be overdue at approval) | YouTube + Instagram (Facebook manual) | Ice or particle? Comment one word 👇 · playlist: Real but Impossible |
-| 024 | Operation Northwoods, the real 1962 plan to fake attacks and blame Cuba (lane 4, little-known; Kokoro voice; loop ending) | 3b03814a-0e79-4d6d-ad68-ab5098880f22 | DRAFT, planned 1 Dec 13:00 IST | YouTube + Instagram (Facebook manual) | Would they have gone through with it? Yes or no 👇 · playlist: UFO & Conspiracy Files |
+| 024 | Operation Northwoods | 3b03814a-0e79-4d6d-ad68-ab5098880f22 | PUBLISHED 1 Dec 13:00 (YT mJgHaF22OQY, IG DgZcle7OoOX) - moved to published table; still needs pin, audience, thumbnail check, playlist UFO & Conspiracy Files | YouTube + Instagram | Would they have gone through with it? Yes or no 👇 |
+| 025 | The Bell Witch, Part 1: the rabbit-headed dog, the knocking, the voice called Kate (Tennessee 1817; lane 1/2, character-first) · series REAL HAUNTINGS #1 Part 1 · premium George voice | d269185f-a789-45df-8800-ecc42868fcce | DRAFT, planned 1 Dec 19:30 IST | YouTube + Instagram | Spirit or trick? Comment one word 👇 · playlist: Creepy True Cases |
+| 026 | The Bell Witch, Part 2: John Bell's death, the vial, the funeral, the 1894 book (Part 2 of Ep 025; must go in the slot right after Ep 025) · series REAL HAUNTINGS #1 Part 2 · Kokoro voice | c35fd4c7-286b-4fb3-9f72-9ed9b8072cd6 | DRAFT, planned 2 Dec 13:00 IST | YouTube + Instagram | Ghost or murder? Comment one word 👇 · playlist: Creepy True Cases |
 
 Note: the vidIQ free plan allows 3 YouTube uploads per day (resets 08:00 UTC = 13:30 IST). Publishing a scheduled YouTube draft counts as that day's upload, so publish at most 3 YouTube destinations per Pacific day.
+
+## Series counts (GROWTH RULES)
+- REAL HAUNTINGS: #1 = Bell Witch (Ep 025 Part 1 + Ep 026 Part 2). Next story in this series is #2.
+- Other series not started yet (use e.g. REAL MONSTERS, CURSED PEOPLE, UNSOLVED DEATHS, SIGNALS and start each at #1).
 
 ## Teased next
 - From 29 Nov 2026 outros no longer tease the next topic (only "Follow for episode 0NN"). The Lead Masks promise below is the LAST teased topic: make it as the next episode, then pick topics freely.
 - Ep 021 (numbering shifted by one; the Krampus video's outro says EPISODE 020) is promised in the Krampus episode's outro: the Lead Masks case (Niterói, Brazil, 1966): two men found dead on a hill wearing lead masks ("Next: two men found dead, wearing lead masks"). Fact-check names, date and the note before scripting.
 
 ## Reserved
-- (none) Gef was published as Ep 017 on 25 Nov. Next free episode number: 025. Slots already taken: 25 Nov 22:30, 26 Nov 06:30, 26 Nov 19:30.
+- (none) Gef was published as Ep 017 on 25 Nov. Next free episode number: 027 (Ep 025-026 built 1 Dec). Slots already taken: 25 Nov 22:30, 26 Nov 06:30, 26 Nov 19:30.
 
 ## Idea bank (unused; pick by lane, see README content mix + scroll-stop test)
 Older ideas: Bloop follow-ups (Julia, Slow Down), Hansel and Gretel dark origin, Bradford 1858 poisoned sweets, Juliane Koepcke fall, Centralia fire (teased for Ep 017), Great Pyramid has no writing inside, room under the Sphinx (theory), Ring a Ring o' Roses myth, North Sentinel Island, Voynich manuscript, Flight 19, Ourang Medan legend, Somerton Man (named 2022), hearing your name when no one called, the Hum.
-1 Myths & legends: Mothman of Point Pleasant, Wendigo, Kraken -> the real giant squid, Bloody Mary origin, Hope Diamond "curse", Banshee.
+1 Myths & legends (Bell Witch used Ep 025-026): Mothman of Point Pleasant, Wendigo, Kraken -> the real giant squid, Bloody Mary origin, Hope Diamond "curse", Banshee.
 2 Horror / creepy true: Gloria Ramirez "toxic lady" (1994), Island of the Dolls (Mexico), Paris Catacombs, Annabelle doll (claims), Polybius arcade legend (urban legend).
 3 UFOs / space: Phoenix Lights (1997), Rendlesham Forest (1980), Nimitz "Tic Tac" (2004), Tehran 1976 jet encounter, Westall (1966), 'Oumuamua, Hessdalen lights.
 4 Conspiracies: MKUltra (real), Operation Northwoods (real proposal), Area 51 (admitted 2013), Moon-landing hoax claims vs evidence, Denver Airport theories, "Paul is dead", Birds Aren't Real (satire).
