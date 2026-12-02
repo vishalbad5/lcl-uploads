@@ -63,11 +63,15 @@ Tip: works in the built-in browser only when the pane is wide (about 750 px or m
 | 024 | Operation Northwoods | 3b03814a-0e79-4d6d-ad68-ab5098880f22 | PUBLISHED 1 Dec 13:00 (YT mJgHaF22OQY, IG DgZcle7OoOX) - moved to published table; still needs pin, audience, thumbnail check, playlist UFO & Conspiracy Files | YouTube + Instagram | Would they have gone through with it? Yes or no 👇 |
 | 025 | The Bell Witch, Part 1: the rabbit-headed dog, the knocking, the voice called Kate (Tennessee 1817; lane 1/2, character-first) · series REAL HAUNTINGS #1 Part 1 · premium George voice | d269185f-a789-45df-8800-ecc42868fcce | DRAFT, planned 1 Dec 19:30 IST | YouTube + Instagram | Spirit or trick? Comment one word 👇 · playlist: Creepy True Cases |
 | 026 | The Bell Witch, Part 2: John Bell's death, the vial, the funeral, the 1894 book (Part 2 of Ep 025; must go in the slot right after Ep 025) · series REAL HAUNTINGS #1 Part 2 · Kokoro voice | c35fd4c7-286b-4fb3-9f72-9ed9b8072cd6 | DRAFT, planned 2 Dec 13:00 IST | YouTube + Instagram | Ghost or murder? Comment one word 👇 · playlist: Creepy True Cases |
+| 027 | The Flatwoods Monster (West Virginia, 12 Sep 1952; 10-ft figure, glowing red face, spade hood; skeptics: meteor + aircraft beacon + barn owl) · lane 3, character-first · series ALIEN ENCOUNTERS #1 · premium George voice · 1950s pulp-comic halftone style | 8d2f51e3-7be6-4164-9699-a4f59ded4379 | DRAFT, planned 2 Dec 19:30 IST | YouTube + Instagram | Alien or owl? Comment one word 👇 · playlist: UFO & Conspiracy Files |
+| 028 | Mike the Headless Chicken (Fruita, Colorado, 1945-1947; lived 18 months after the axe) · lane 5/6, character-first · series REAL BUT IMPOSSIBLE #1 · Kokoro voice · 1940s sideshow-poster style | 5bd8648e-79b6-47a4-8a7b-80698a58040a | DRAFT, planned 3 Dec 13:00 IST | YouTube + Instagram | Miracle or cruelty? Comment one word 👇 · playlist: Real but Impossible |
 
 Note: the vidIQ free plan allows 3 YouTube uploads per day (resets 08:00 UTC = 13:30 IST). Publishing a scheduled YouTube draft counts as that day's upload, so publish at most 3 YouTube destinations per Pacific day.
 
 ## Series counts (GROWTH RULES)
 - REAL HAUNTINGS: #1 = Bell Witch (Ep 025 Part 1 + Ep 026 Part 2). Next story in this series is #2.
+- ALIEN ENCOUNTERS: #1 = Flatwoods Monster (Ep 027). Next is #2.
+- REAL BUT IMPOSSIBLE: #1 = Mike the Headless Chicken (Ep 028). Next is #2.
 - Other series not started yet (use e.g. REAL MONSTERS, CURSED PEOPLE, UNSOLVED DEATHS, SIGNALS and start each at #1).
 
 ## Teased next
@@ -75,13 +79,13 @@ Note: the vidIQ free plan allows 3 YouTube uploads per day (resets 08:00 UTC = 1
 - Ep 021 (numbering shifted by one; the Krampus video's outro says EPISODE 020) is promised in the Krampus episode's outro: the Lead Masks case (Niterói, Brazil, 1966): two men found dead on a hill wearing lead masks ("Next: two men found dead, wearing lead masks"). Fact-check names, date and the note before scripting.
 
 ## Reserved
-- (none) Gef was published as Ep 017 on 25 Nov. Next free episode number: 027 (Ep 025-026 built 1 Dec). Slots already taken: 25 Nov 22:30, 26 Nov 06:30, 26 Nov 19:30.
+- (none) Gef was published as Ep 017 on 25 Nov. Next free episode number: 029 (Ep 027-028 built 2 Dec). Slots already taken: 25 Nov 22:30, 26 Nov 06:30, 26 Nov 19:30.
 
 ## Idea bank (unused; pick by lane, see README content mix + scroll-stop test)
 Older ideas: Bloop follow-ups (Julia, Slow Down), Hansel and Gretel dark origin, Bradford 1858 poisoned sweets, Juliane Koepcke fall, Centralia fire (teased for Ep 017), Great Pyramid has no writing inside, room under the Sphinx (theory), Ring a Ring o' Roses myth, North Sentinel Island, Voynich manuscript, Flight 19, Ourang Medan legend, Somerton Man (named 2022), hearing your name when no one called, the Hum.
 1 Myths & legends (Bell Witch used Ep 025-026): Mothman of Point Pleasant, Wendigo, Kraken -> the real giant squid, Bloody Mary origin, Hope Diamond "curse", Banshee.
 2 Horror / creepy true: Gloria Ramirez "toxic lady" (1994), Island of the Dolls (Mexico), Paris Catacombs, Annabelle doll (claims), Polybius arcade legend (urban legend).
-3 UFOs / space: Phoenix Lights (1997), Rendlesham Forest (1980), Nimitz "Tic Tac" (2004), Tehran 1976 jet encounter, Westall (1966), 'Oumuamua, Hessdalen lights.
+3 UFOs / space (Flatwoods Monster used Ep 027): Phoenix Lights (1997), Rendlesham Forest (1980), Nimitz "Tic Tac" (2004), Tehran 1976 jet encounter, Westall (1966), 'Oumuamua, Hessdalen lights.
 4 Conspiracies: MKUltra (real), Operation Northwoods (real proposal), Area 51 (admitted 2013), Moon-landing hoax claims vs evidence, Denver Airport theories, "Paul is dead", Birds Aren't Real (satire).
 5 Sci-fi but real: tardigrades survived open space, zombie-ant fungus, Boötes Void, rogue planets, Kessler syndrome, Arecibo message (1974), Voyager Golden Record, "mirror life" warning (2024), Lake Vostok.
 Follow-ups to hits (26 Nov): after Kola (Ep 015) -> Challenger Deep, Lake Vostok's sealed lake, Darvaza "Door to Hell" crater; after Gef (Ep 017) -> Clever Hans the counting horse, Kanzi the bonobo who talks with symbols, the Enfield poltergeist (claims); after Jellyfish UFO (Ep 012) -> Nimitz Tic Tac, 2024 New Jersey drone wave; after Upsweep (Ep 011) -> Julia, Slow Down (NOAA sounds).
