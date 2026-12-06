@@ -22,6 +22,7 @@
 | 025 | The Bell Witch, Part 1 (REAL HAUNTINGS #1) | 2026-12-01 ~20:04 (approved in another session) | 5YjaH644p8w · IG reel DgaNLsRpdeW |
 | 026 | The Bell Witch, Part 2 (REAL HAUNTINGS #1) | YT 2026-12-01 ~20:04, IG 2026-12-02 13:00 | 9EzfiSoHQXs · IG reel DgcBfTFIIvT |
 | 027 | Flatwoods Monster (ALIEN ENCOUNTERS #1) | YT 2026-12-04 12:02, IG 12:02 (approved in another session) | L7HPk_Ef5vQ · IG reel DghEVOhBWZf |
+| 028 | Mike the Headless Chicken (REAL BUT IMPOSSIBLE #1) | YT 2026-12-04 12:02, IG 15:05 | Jvw306qtmIg · IG reel DghZSywMm3B |
 | 029 | The Mothman, Part 1 (REAL MONSTERS #1) | YT 2026-12-04 12:02, IG 18:05 | o5ouCGRDdT4 · IG reel Dght343TieA |
 
 ## Pinned question comments (post from the channel + pin on YouTube; mark pinned when done)
