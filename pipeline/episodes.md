@@ -24,6 +24,9 @@
 | 027 | Flatwoods Monster (ALIEN ENCOUNTERS #1) | YT 2026-12-04 12:02, IG 12:02 (approved in another session) | L7HPk_Ef5vQ · IG reel DghEVOhBWZf |
 | 028 | Mike the Headless Chicken (REAL BUT IMPOSSIBLE #1) | YT 2026-12-04 12:02, IG 15:05 | Jvw306qtmIg · IG reel DghZSywMm3B |
 | 029 | The Mothman, Part 1 (REAL MONSTERS #1) | YT 2026-12-04 12:02, IG 18:05 | o5ouCGRDdT4 · IG reel Dght343TieA |
+| 030 | The Mothman, Part 2 (REAL MONSTERS #1) | 2026-12-06 ~20:45 (approved 6 Dec) | c58JC562hMQ · IG reel DgnJn_uM6FA |
+| 031 | Kaspar Hauser (STRANGE PEOPLE #1) | scheduled 2026-12-06 23:43 IST (YT + IG) | qINOqhcU6xA (private until then) · IG scheduled |
+| 032 | Mary Toft rabbit hoax (REAL OR HOAX? #1) | scheduled 2026-12-07 13:00 IST (YT + IG) | l-CUEv40zmM (private until then) · IG scheduled |
 
 ## Pinned question comments (post from the channel + pin on YouTube; mark pinned when done)
 Tip: works in the built-in browser only when the pane is wide (about 750 px or more); use youtube.com/shorts/<id>, play the video muted so the side buttons load, open comments, post, then the comment's Action menu -> Pin -> confirm. Before posting, check the comment is not already there (no duplicates).
@@ -57,6 +60,9 @@ Tip: works in the built-in browser only when the pane is wide (about 750 px or m
 | L7HPk_Ef5vQ (Ep 027 Flatwoods) | Alien or owl? Comment one word 👇 | no (also audience, thumbnail check, playlist UFO & Conspiracy Files) |
 | Jvw306qtmIg (Ep 028 Mike) | Miracle or cruelty? Comment one word 👇 | no (also audience, thumbnail check, playlist Real but Impossible) |
 | o5ouCGRDdT4 (Ep 029 Mothman P1) | Monster or bird? Comment one word 👇 | no (also audience, thumbnail check, playlist Myths & Monsters) |
+| c58JC562hMQ (Ep 030 Mothman P2, live 6 Dec ~20:45) | Warning or coincidence? Comment one word 👇 | no (also audience, thumbnail check, playlist Myths & Monsters) |
+| qINOqhcU6xA (Ep 031 Kaspar Hauser, public 6 Dec 23:43) | Lost prince or liar? Comment one word 👇 | no (also audience, thumbnail check, playlist Vanished & Dark History) |
+| l-CUEv40zmM (Ep 032 Mary Toft, public 7 Dec 13:00) | Liar or pawn? Comment one word 👇 | no (also audience, thumbnail check, playlist Creepy True Cases) |
 | (Ep 014, uploaded by hand, ID not logged) | Fate… or pure luck? 👇 | yes (pinned by Vishal) |
 
 ## Built - awaiting approval
@@ -71,9 +77,6 @@ Tip: works in the built-in browser only when the pane is wide (about 750 px or m
 | 022 | Gloria Ramirez, the Toxic Lady (Riverside, 1994) - built by the 29 Nov run; its outro still teases "Case file 023: the 90-day blackout" (old style) | da1d7bb8-6592-4057-9c4c-fd8fd9c1e920 | APPROVED + SCHEDULED 30 Nov 13:00 IST (YT X-DmURLNZsw with custom thumbnail set by hand, IG) | YouTube + Instagram (Facebook manual) | Mass hysteria… or a poison in her blood? 👇 |
 | 023 | ANITA radio pulses | 4858f3ec-488c-45a4-95e4-1942f52f4428 | PUBLISHED (YT uXRRYGJWiVo, IG DgXnDM_iq6t) - moved to published table; still needs pin, audience, thumbnail check, playlist Real but Impossible | YouTube + Instagram | Ice or particle? Comment one word 👇 |
 | 024 | Operation Northwoods | 3b03814a-0e79-4d6d-ad68-ab5098880f22 | PUBLISHED 1 Dec 13:00 (YT mJgHaF22OQY, IG DgZcle7OoOX) - moved to published table; still needs pin, audience, thumbnail check, playlist UFO & Conspiracy Files | YouTube + Instagram | Would they have gone through with it? Yes or no 👇 |
-| 030 | The Mothman, Part 2: Silver Bridge collapse 15 Dec 1967 (46 dead, 31 vehicles, eyebar flaw), John Keel 1975 legend, 12-ft statue (Part 2 of Ep 029; must go in the slot right after Ep 029) · series REAL MONSTERS #1 Part 2 · Kokoro voice · steel-blue newsreel + blueprint style | 688230dc-f639-45c3-a3ea-08ae9dc40950 | STILL A DRAFT on both YT + IG as of 6 Dec (Ep 027-029 went out 4 Dec without it); overdue - on approval it goes FIRST (Part 1 is already live) | YouTube + Instagram | Warning or coincidence? Comment one word 👇 · playlist: Myths & Monsters |
-| 031 | Kaspar Hauser, the boy from nowhere (Nuremberg 1828; letter 'keep him or hang him', dark-cell claim, Baden prince rumor, Ansbach stabbing 14 Dec 1833 + mirror-writing note, 2024 hair mtDNA rules out Baden) · lane 6, character-first · series STRANGE PEOPLE #1 · premium George voice · copper-engraving/ink-on-parchment style | 582e6055-35e1-44e3-92ea-0abec1808a6f | DRAFT, planned 6 Dec 19:30 IST | YouTube + Instagram | Lost prince or liar? Comment one word 👇 · playlist: Vanished & Dark History |
-| 032 | Mary Toft, the 1726 rabbit-birth hoax (Godalming; John Howard, 9 dead baby rabbits in a day; King George I's surgeon St. André convinced; porter caught with a rabbit; confession 7 Dec 1726) · lane 2/4, character-first · series REAL OR HOAX? #1 · Kokoro voice · Georgian woodcut-broadsheet style | 11cbf20b-2dd4-4e2d-82ce-46536690e9c0 | DRAFT, planned 7 Dec 13:00 IST | YouTube + Instagram | Liar or pawn? Comment one word 👇 · playlist: Creepy True Cases |
 
 Note: the vidIQ free plan allows 3 YouTube uploads per day (resets 08:00 UTC = 13:30 IST). Publishing a scheduled YouTube draft counts as that day's upload, so publish at most 3 YouTube destinations per Pacific day.
 
@@ -91,7 +94,7 @@ Note: the vidIQ free plan allows 3 YouTube uploads per day (resets 08:00 UTC = 1
 - Ep 021 (numbering shifted by one; the Krampus video's outro says EPISODE 020) is promised in the Krampus episode's outro: the Lead Masks case (Niterói, Brazil, 1966): two men found dead on a hill wearing lead masks ("Next: two men found dead, wearing lead masks"). Fact-check names, date and the note before scripting.
 
 ## Reserved
-- (none) Gef was published as Ep 017 on 25 Nov. Next free episode number: 033 (Ep 031-032 built 6 Dec). Slots already taken: 25 Nov 22:30, 26 Nov 06:30, 26 Nov 19:30.
+- (none) Gef was published as Ep 017 on 25 Nov. Next free episode number: 033 (Ep 031-032 built 6 Dec). Slots already taken: 6 Dec 20:45 (Ep 030), 6 Dec 23:43 (Ep 031), 7 Dec 13:00 (Ep 032); 25 Nov 22:30, 26 Nov 06:30, 26 Nov 19:30.
 
 ## Idea bank (unused; pick by lane, see README content mix + scroll-stop test)
 Older ideas: Bloop follow-ups (Julia, Slow Down), Hansel and Gretel dark origin, Bradford 1858 poisoned sweets, Juliane Koepcke fall, Centralia fire (teased for Ep 017), Great Pyramid has no writing inside, room under the Sphinx (theory), Ring a Ring o' Roses myth, North Sentinel Island, Voynich manuscript, Flight 19, Ourang Medan legend, Somerton Man (named 2022), hearing your name when no one called, the Hum.
