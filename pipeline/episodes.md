@@ -78,9 +78,11 @@ Tip: works in the built-in browser only when the pane is wide (about 750 px or m
 | 023 | ANITA radio pulses | 4858f3ec-488c-45a4-95e4-1942f52f4428 | PUBLISHED (YT uXRRYGJWiVo, IG DgXnDM_iq6t) - moved to published table; still needs pin, audience, thumbnail check, playlist Real but Impossible | YouTube + Instagram | Ice or particle? Comment one word 👇 |
 | 024 | Operation Northwoods | 3b03814a-0e79-4d6d-ad68-ab5098880f22 | PUBLISHED 1 Dec 13:00 (YT mJgHaF22OQY, IG DgZcle7OoOX) - moved to published table; still needs pin, audience, thumbnail check, playlist UFO & Conspiracy Files | YouTube + Instagram | Would they have gone through with it? Yes or no 👇 |
 
+| 034 | Kuchisake-onna, Japan's 1979 slit-mouthed woman panic (built 7 Dec; Ep 033 number left for Apollo 17, being made on the PC runner) | 25103e8a-092a-4e20-9ed3-46ea935644d4 | 2026-12-07 19:30 IST (overdue at approval -> post now) | YouTube + Instagram | Rumor or real? Comment one word 👇 |
+| 035 | Juliane Koepcke, fell 3 km into the Amazon and lived (LANSA 508, 1971) | f2fc5909-197d-4aa6-8236-e3aca767e784 | 2026-12-08 13:00 IST | YouTube + Instagram | Luck or skill? Comment one word 👇 |
 Note: the vidIQ free plan allows 3 YouTube uploads per day (resets 08:00 UTC = 13:30 IST). Publishing a scheduled YouTube draft counts as that day's upload, so publish at most 3 YouTube destinations per Pacific day.
 
-## Series counts (GROWTH RULES)
+## Series counts (GROWTH RULES; series tags in titles dropped from 7 Dec revised plan, Ep 034+ have none)
 - REAL HAUNTINGS: #1 = Bell Witch (Ep 025 Part 1 + Ep 026 Part 2). Next story in this series is #2.
 - ALIEN ENCOUNTERS: #1 = Flatwoods Monster (Ep 027). Next is #2.
 - REAL BUT IMPOSSIBLE: #1 = Mike the Headless Chicken (Ep 028). Next is #2.
@@ -94,7 +96,7 @@ Note: the vidIQ free plan allows 3 YouTube uploads per day (resets 08:00 UTC = 1
 - Ep 021 (numbering shifted by one; the Krampus video's outro says EPISODE 020) is promised in the Krampus episode's outro: the Lead Masks case (Niterói, Brazil, 1966): two men found dead on a hill wearing lead masks ("Next: two men found dead, wearing lead masks"). Fact-check names, date and the note before scripting.
 
 ## Reserved
-- (none) Gef was published as Ep 017 on 25 Nov. Next free episode number: 033 (Ep 031-032 built 6 Dec). Slots already taken: 6 Dec 20:45 (Ep 030), 6 Dec 23:43 (Ep 031), 7 Dec 13:00 (Ep 032); 25 Nov 22:30, 26 Nov 06:30, 26 Nov 19:30.
+- Ep 033 = Apollo 17 three lights (approved 7 Dec in another session, built on Vishal's PC runner). Ep 034-035 built by the 7 Dec daily run. Next free episode number: 036. Slots already taken: 7 Dec 19:30 (Ep 034 draft), 8 Dec 13:00 (Ep 035 draft); 6 Dec 20:45 (Ep 030), 6 Dec 23:43 (Ep 031), 7 Dec 13:00 (Ep 032); 25 Nov 22:30, 26 Nov 06:30, 26 Nov 19:30.
 
 ## Idea bank (unused; pick by lane, see README content mix + scroll-stop test)
 Older ideas: Bloop follow-ups (Julia, Slow Down), Hansel and Gretel dark origin, Bradford 1858 poisoned sweets, Juliane Koepcke fall, Centralia fire (teased for Ep 017), Great Pyramid has no writing inside, room under the Sphinx (theory), Ring a Ring o' Roses myth, North Sentinel Island, Voynich manuscript, Flight 19, Ourang Medan legend, Somerton Man (named 2022), hearing your name when no one called, the Hum.
