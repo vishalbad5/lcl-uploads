@@ -80,6 +80,8 @@ Tip: works in the built-in browser only when the pane is wide (about 750 px or m
 
 | 034 | Kuchisake-onna, Japan's 1979 slit-mouthed woman panic (built 7 Dec; Ep 033 number left for Apollo 17, being made on the PC runner) | 25103e8a-092a-4e20-9ed3-46ea935644d4 | 2026-12-07 19:30 IST (overdue at approval -> post now) | YouTube + Instagram | Rumor or real? Comment one word 👇 |
 | 035 | Juliane Koepcke, fell 3 km into the Amazon and lived (LANSA 508, 1971) | f2fc5909-197d-4aa6-8236-e3aca767e784 | 2026-12-08 13:00 IST | YouTube + Instagram | Luck or skill? Comment one word 👇 |
+| 036 | The oarfish "doomsday fish" earthquake legend (2026 sightings Mexico/Philippines/Chile; 2019 study) - lane 1, built 8 Dec | 89429aa2-653b-4bb5-bf08-fd00bd0f7022 | 2026-12-08 19:30 IST | YouTube + Instagram | Omen or coincidence? Comment one word 👇 |
+| 037 | Max Headroom signal hijacking, Chicago 1987, never caught - lane 6, built 8 Dec | 8e117c58-9cf4-4a2d-9519-cc2a20b84308 | 2026-12-09 13:00 IST | YouTube + Instagram | Prankster or genius? Comment one word 👇 |
 Note: the vidIQ free plan allows 3 YouTube uploads per day (resets 08:00 UTC = 13:30 IST). Publishing a scheduled YouTube draft counts as that day's upload, so publish at most 3 YouTube destinations per Pacific day.
 
 ## Series counts (GROWTH RULES; series tags in titles dropped from 7 Dec revised plan, Ep 034+ have none)
@@ -96,7 +98,7 @@ Note: the vidIQ free plan allows 3 YouTube uploads per day (resets 08:00 UTC = 1
 - Ep 021 (numbering shifted by one; the Krampus video's outro says EPISODE 020) is promised in the Krampus episode's outro: the Lead Masks case (Niterói, Brazil, 1966): two men found dead on a hill wearing lead masks ("Next: two men found dead, wearing lead masks"). Fact-check names, date and the note before scripting.
 
 ## Reserved
-- Ep 033 = Apollo 17 three lights (approved 7 Dec in another session, built on Vishal's PC runner). Ep 034-035 built by the 7 Dec daily run. Next free episode number: 036. Slots already taken: 7 Dec 19:30 (Ep 034 draft), 8 Dec 13:00 (Ep 035 draft); 6 Dec 20:45 (Ep 030), 6 Dec 23:43 (Ep 031), 7 Dec 13:00 (Ep 032); 25 Nov 22:30, 26 Nov 06:30, 26 Nov 19:30.
+- Ep 033 = Apollo 17 three lights (approved 7 Dec in another session, built on Vishal's PC runner). Ep 034-035 built by the 7 Dec daily run, Ep 036-037 by the 8 Dec run. Next free episode number: 038. Slots already taken: 7 Dec 19:30 (Ep 034 draft), 8 Dec 13:00 (Ep 035 draft), 8 Dec 19:30 (Ep 036 draft), 9 Dec 13:00 (Ep 037 draft); 6 Dec 20:45 (Ep 030), 6 Dec 23:43 (Ep 031), 7 Dec 13:00 (Ep 032); 25 Nov 22:30, 26 Nov 06:30, 26 Nov 19:30.
 
 ## Idea bank (unused; pick by lane, see README content mix + scroll-stop test)
 Older ideas: Bloop follow-ups (Julia, Slow Down), Hansel and Gretel dark origin, Bradford 1858 poisoned sweets, Juliane Koepcke fall, Centralia fire (teased for Ep 017), Great Pyramid has no writing inside, room under the Sphinx (theory), Ring a Ring o' Roses myth, North Sentinel Island, Voynich manuscript, Flight 19, Ourang Medan legend, Somerton Man (named 2022), hearing your name when no one called, the Hum.
@@ -106,7 +108,7 @@ Older ideas: Bloop follow-ups (Julia, Slow Down), Hansel and Gretel dark origin,
 4 Conspiracies: MKUltra (real), Operation Northwoods (real proposal), Area 51 (admitted 2013), Moon-landing hoax claims vs evidence, Denver Airport theories, "Paul is dead", Birds Aren't Real (satire).
 5 Sci-fi but real: tardigrades survived open space, zombie-ant fungus, Boötes Void, rogue planets, Kessler syndrome, Arecibo message (1974), Voyager Golden Record, "mirror life" warning (2024), Lake Vostok.
 Follow-ups to hits (26 Nov): after Kola (Ep 015) -> Challenger Deep, Lake Vostok's sealed lake, Darvaza "Door to Hell" crater; after Gef (Ep 017) -> Clever Hans the counting horse, Kanzi the bonobo who talks with symbols, the Enfield poltergeist (claims); after Jellyfish UFO (Ep 012) -> Nimitz Tic Tac, 2024 New Jersey drone wave; after Upsweep (Ep 011) -> Julia, Slow Down (NOAA sounds).
-6 Unsolved / vanished: UVB-76 "The Buzzer", Max Headroom signal hijack (1987), Oak Island money pit, foreign accent syndrome, Phineas Gage, Mike the headless chicken, Lake Natron "stone" animals.
+6 Unsolved / vanished (Max Headroom hijack used Ep 037): UVB-76 "The Buzzer", Oak Island money pit, foreign accent syndrome, Phineas Gage, Mike the headless chicken, Lake Natron "stone" animals.
 
 ## Thumbnail note (26 Nov)
 - vidIQ did NOT apply YouTube thumbnails for Ep 018-020 (Studio showed auto frames mq2.jpg). Fixed by hand in YouTube Studio (also had to answer "Not made for kids", which vidIQ uploads leave blank). Check thumbnails after every vidIQ upload: a custom one shows as mqdefault.jpg?v=... in Studio.
