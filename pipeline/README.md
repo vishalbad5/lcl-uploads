@@ -1,5 +1,13 @@
 > FACEBOOK DROPPED (Vishal, 30 Nov 2026: no growth there). Post to YouTube + Instagram only. Do not post to Facebook, do not ask him to post it by hand, and do not mention Facebook in messages. This overrides any Facebook step anywhere else.
 
+> CHARACTER VOICES (Vishal, 9 Dec 2026): in EVERY video where a character speaks (a creature, ghost, witness, victim, the
+> "voice" in a haunting...), that character's lines are voiced in their OWN voice, never by the narrator. Narrator stays George.
+> Build character voices with free tools only: another Kokoro voice (e.g. bf_emma/af_bella for women, am_onyx/bm_lewis for men,
+> a child-like voice by pitch-up) plus ffmpeg/rubberband effects to fit the character (pitch, formant, echo, distortion, whisper
+> layer), like Gef (pitched, crushed, echo) and Voirrey (separate female voice) in Ep 017. Keep each character's voice the same
+> if they return. If a run can reach Vishal's PC runner, it may use the voice software there instead. Caption lines spoken by a
+> character carry a small speaker tag (e.g. "— KATE —").
+
 > GROWTH RULES (Vishal approved 30 Nov 2026; based on Instagram data: Gef 1,282 views and Toxic Lady 1,263 views vs. under 170 for
 > everything else; 3,678 accounts reached but only 16 profile visits and 2 followers). These override older rules where they differ:
 > 1. CHARACTER-FIRST TOPICS: about 70 % of topics are about ONE strange person or creature with a "real or not?" twist
