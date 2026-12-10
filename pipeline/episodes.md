@@ -63,8 +63,8 @@ Tip: works in the built-in browser only when the pane is wide (about 750 px or m
 | c58JC562hMQ (Ep 030 Mothman P2, live 6 Dec ~20:45) | Warning or coincidence? Comment one word 👇 | no (also audience, thumbnail check, playlist Myths & Monsters) |
 | qINOqhcU6xA (Ep 031 Kaspar Hauser, public 6 Dec 23:43) | Lost prince or liar? Comment one word 👇 | no (also audience, thumbnail check, playlist Vanished & Dark History) |
 | l-CUEv40zmM (Ep 032 Mary Toft, public 7 Dec 13:00) | Liar or pawn? Comment one word 👇 | no (also audience, thumbnail check, playlist Creepy True Cases) |
-| (Ep 037 Max Headroom, public 10 Dec 19:30) | Prankster or genius? Comment one word 👇 | no |
-| (Ep 038 Phineas Gage, public 11 Dec 19:30) | Changed man or exaggerated legend? Comment one word 👇 | no |
+| dx5K_6aQlp4 (Ep 037 Max Headroom, public 10 Dec 19:30) | Prankster or genius? Comment one word 👇 | no |
+| 4ZaSOUU812M (Ep 038 Phineas Gage, public 11 Dec 19:30) | Changed man or exaggerated legend? Comment one word 👇 | no |
 | (Ep 014, uploaded by hand, ID not logged) | Fate… or pure luck? 👇 | yes (pinned by Vishal) |
 
 ## Built - awaiting approval
@@ -83,8 +83,8 @@ Tip: works in the built-in browser only when the pane is wide (about 750 px or m
 | 034 | Kuchisake-onna, Japan's 1979 slit-mouthed woman panic (built 7 Dec; Ep 033 number left for Apollo 17, being made on the PC runner) | 25103e8a-092a-4e20-9ed3-46ea935644d4 | 2026-12-07 19:30 IST (overdue at approval -> post now) | YouTube + Instagram | Rumor or real? Comment one word 👇 |
 | 035 | Juliane Koepcke, fell 3 km into the Amazon and lived (LANSA 508, 1971) | f2fc5909-197d-4aa6-8236-e3aca767e784 | 2026-12-08 13:00 IST | YouTube + Instagram | Luck or skill? Comment one word 👇 |
 | 036 | The oarfish "doomsday fish" earthquake legend (2026 sightings Mexico/Philippines/Chile; 2019 study) - lane 1, built 8 Dec | 89429aa2-653b-4bb5-bf08-fd00bd0f7022 | 2026-12-08 19:30 IST | YouTube + Instagram | Omen or coincidence? Comment one word 👇 |
-| 037 | Max Headroom signal hijacking, Chicago 1987, never caught - lane 6, built 8 Dec | 8e117c58-9cf4-4a2d-9519-cc2a20b84308 | 2026-12-10 19:30 IST: IG SCHEDULED 9 Dec; YouTube destination (2f0457bc) publish time re-set (it had been dropped) and submitted 08:11 UTC 10 Dec; vidIQ retrying on YouTube rateLimitExceeded, recheck 09:15 UTC | YouTube + Instagram | Prankster or genius? Comment one word 👇 |
-| 038 | Phineas Gage, 13-lb iron rod through his skull (Vermont 1848) - built 9 Dec (daily one-a-day run), title "Iron Bar Through His Skull. He Lived \| Phineas Gage" | ae07ba72-aca9-48af-8f8d-4161c4829bc0 | 2026-12-11 19:30 IST: IG SCHEDULED 9 Dec; YouTube destination (a249fe93) publish time re-set and submitted 08:11 UTC 10 Dec; vidIQ retrying on YouTube rateLimitExceeded. IG thumbnail image post 2bae8f0b scheduled 15 Dec 10:00 IST | YouTube + Instagram | Changed or legend? Comment one word 👇 |
+| 037 | Max Headroom signal hijacking, Chicago 1987, never caught - lane 6, built 8 Dec | 8e117c58-9cf4-4a2d-9519-cc2a20b84308 | 2026-12-10 19:30 IST: IG SCHEDULED 9 Dec; YT UPLOADED dx5K_6aQlp4 (private until 19:30 IST 10 Dec, 3rd attempt after rateLimitExceeded) | YouTube + Instagram | Prankster or genius? Comment one word 👇 |
+| 038 | Phineas Gage, 13-lb iron rod through his skull (Vermont 1848) - built 9 Dec (daily one-a-day run), title "Iron Bar Through His Skull. He Lived \| Phineas Gage" | ae07ba72-aca9-48af-8f8d-4161c4829bc0 | 2026-12-11 19:30 IST: IG SCHEDULED 9 Dec; YT UPLOADED 4ZaSOUU812M (private until 19:30 IST 11 Dec). IG thumbnail image post 2bae8f0b scheduled 15 Dec 10:00 IST | YouTube + Instagram | Changed or legend? Comment one word 👇 |
 Note: the vidIQ free plan allows 3 YouTube uploads per day (resets 08:00 UTC = 13:30 IST). Publishing a scheduled YouTube draft counts as that day's upload, so publish at most 3 YouTube destinations per Pacific day.
 
 ## Series counts (GROWTH RULES; series tags in titles dropped from 7 Dec revised plan, Ep 034+ have none)
