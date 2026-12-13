@@ -26,7 +26,7 @@
 | 029 | The Mothman, Part 1 (REAL MONSTERS #1) | YT 2026-12-04 12:02, IG 18:05 | o5ouCGRDdT4 · IG reel Dght343TieA |
 | 030 | The Mothman, Part 2 (REAL MONSTERS #1) | 2026-12-06 ~20:45 (approved 6 Dec) | c58JC562hMQ · IG reel DgnJn_uM6FA |
 | 031 | Kaspar Hauser (STRANGE PEOPLE #1) | scheduled 2026-12-06 23:43 IST (YT + IG) | qINOqhcU6xA (private until then) · IG scheduled |
-| 040 | UVB-76 "The Buzzer" shortwave radio (4625 kHz; silent ~2 h on 13 Nov 2026) - built 13 Dec, title "UVB-76: The Radio Buzzing 25 Times a Minute Since 1982"; related video: Ep 011 Upsweep | YT + IG 2026-12-13 19:30 IST (postId c41384e0-5a71-4198-a99c-9c24e605b61d); IG thumbnail image post 16 Dec 10:00 (postId 13b66cbc-fea1-4160-b1a4-5288d7334649) | YT id: see vidIQ post status |
+| 040 | UVB-76 "The Buzzer" shortwave radio (4625 kHz; silent ~2 h on 13 Nov 2026) - built 13 Dec, title "UVB-76: The Radio Buzzing 25 Times a Minute Since 1982"; related video: Ep 011 Upsweep | YT + IG 2026-12-13 19:30 IST (postId c41384e0-5a71-4198-a99c-9c24e605b61d); IG thumbnail image post 16 Dec 10:00 (postId 13b66cbc-fea1-4160-b1a4-5288d7334649) | h5vaiUPFSvI (private until 19:30 IST 13 Dec) · IG reel scheduled |
 | 032 | Mary Toft rabbit hoax (REAL OR HOAX? #1) | scheduled 2026-12-07 13:00 IST (YT + IG) | l-CUEv40zmM (private until then) · IG scheduled |
 
 ## Pinned question comments (post from the channel + pin on YouTube; mark pinned when done)
@@ -67,7 +67,7 @@ Tip: works in the built-in browser only when the pane is wide (about 750 px or m
 | dx5K_6aQlp4 (Ep 037 Max Headroom, public 10 Dec 19:30) | Prankster or genius? Comment one word 👇 | no |
 | 4ZaSOUU812M (Ep 038 Phineas Gage, public 11 Dec 19:30) | Changed man or exaggerated legend? Comment one word 👇 | no |
 | _Of4-Lr6WyI (Ep 039 Island of the Dolls, public 12 Dec 19:30) | Grief or ghost? Comment one word 👇 | no |
-| (Ep 040 UVB-76, public 13 Dec 19:30; related video Ep 011) | Marker or doomsday? Comment one word 👇 | no |
+| h5vaiUPFSvI (Ep 040 UVB-76, public 13 Dec 19:30; related video Ep 011) | Marker or doomsday? Comment one word 👇 | no |
 | (Ep 014, uploaded by hand, ID not logged) | Fate… or pure luck? 👇 | yes (pinned by Vishal) |
 
 ## Built - awaiting approval
