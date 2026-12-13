@@ -18,7 +18,7 @@ LOOPCUT_=1.6
 root=55.0; dr=np.zeros(N)
 for f,g in [(root,1),(root*1.006,.8),(root*1.498,.45),(root*2.0,.3),(root*2.38,.2)]: dr+=g*np.sin(2*np.pi*f*t+rng.random()*6)+0.25*g*np.sign(np.sin(2*np.pi*f*t))
 dr=lp(dr,280); dr/=np.abs(dr).max()
-ten=np.interp(t,[0,4,6,9,13,16,21,26,29,32,35,37,41,end-2.2,end],[.85,.7,.85,.75,1,.85,.75,.8,.95,.8,.75,.95,.85,.85,.85])
+ten=np.interp(t,[0,4,9,12,14,19,24,28,32,35,end-2.2,end],[.85,.75,.8,.95,.6,.8,.95,.85,.9,.5,.85,.85])
 add(dr*ten,0,0.17)
 def pluck(f,d=2.2,g=0.06,at=0,pan=0.0):
     n=int(d*SR); p=int(SR/f); buf=rng.uniform(-1,1,p); y=np.zeros(n)
@@ -69,30 +69,32 @@ def rain(a,b,g=0.035):
 # sparse low piano-like plucks, minor
 for i_,base in enumerate(np.arange(1.0,end-3,3.2)):
     for j,f in enumerate([110.0,130.8,164.8] if i_%2==0 else [98.0,123.5,146.8]): pluck(f,1.6,0.05,base+j*0.5,0.3*np.sin(j))
-def wind(a,b,g=0.03):
-    n=int((b-a)*SR); tt=np.arange(n)/SR; y=bp(rng.standard_normal(n),120,1400); y/=np.abs(y).max(); y*=0.6+0.4*np.sin(2*np.pi*0.13*tt+1)
-    add(y*np.minimum(1,np.minimum(tt,(b-a)-tt)/0.5),0,g,a)
-def bubble(a,b,g=0.03):
-    x=a
-    while x<b:
-        n=int(.06*SR); tt=np.arange(n)/SR; f=300+500*rng.random(); add(np.sin(2*np.pi*f*(1+3*tt)*tt)*np.exp(-tt*50),rng.uniform(-.6,.6),g,x); x+=rng.uniform(0.08,0.35)
-def honk(at,g=0.03,f=620):
-    n=int(.22*SR); tt=np.arange(n)/SR; y=np.sign(np.sin(2*np.pi*(f-120*tt/0.22)*tt))*np.sin(np.pi*tt/0.22); add(lp(y,2200),rng.uniform(-.7,.7),g,at)
-def crack(at,g=0.12):
-    n=int(.12*SR); tt=np.arange(n)/SR; add(bp(rng.standard_normal(n),800,7000)*np.exp(-tt*45),0.1,g,at)
-wind(0,end,0.03)
-impact(w(0,8),0.35); for_=[crack(w(0,8)+0.05*j,0.06) for j in range(4)]
-whoosh(ps(1),0.8,0.12)
-bubble(ps(2),ps(5),0.025); riser(ps(3),w(4,7),0.045); impact(w(4,7),0.4)
-whoosh(ps(5),1.0,0.1); heart(ps(5)+0.3,ps(6),0.14,68)
-impact(w(6,0),0.25); impact(w(6,1),0.25); crack(w(6,2),0.15); clang(w(6,4),0.06,330); impact(w(6,4),0.3)
-creak(ps(7),1.1,0.05)
-riser(ps(8),w(8,3),0.04); impact(w(8,3),0.3); impact(w(8,11),0.3); clang(w(8,11),0.05,440)
-heart(ps(9),ps(10),0.18,90); impact(w(9,0),0.3); impact(w(9,2),0.3)
-whoosh(ps(10)-0.3,0.6,0.15); impact(ps(11),0.35)
-for j in range(14): honk(ps(11)+0.25*j+0.1*rng.random(),0.025,560+80*rng.random())
-riser(ps(12),end-LOOPCUT_,0.05); crack(w(13,3),0.1)
+rain(0,end,0.02)
+impact(w(0,3),0.35); clang(w(0,3),0.08,330); creak(0.6,1.4,0.05)
+# ---- Ep 040 cues: recreated UVB-76 style buzz (gated, period matches visuals), static, impacts ----
+OFF=[(w(3,2),w(5,6)+0.1),(w(9,5),ps(10)+0.5)]
+BP=T/round(T/2.4)
+gate=((t%BP)<BP/2).astype(float)
+for a,b in OFF: gate[(t>=a)&(t<b)]=0
+k=int(0.015*SR); gate=np.convolve(gate,np.ones(k)/k,"same")
+bz=np.zeros(N)
+for h in range(1,14): bz+=np.sin(2*np.pi*76*h*t+h)/h**0.8
+bz=np.tanh(bz*1.5); bz=bp(bz,120,3500); bz/=np.abs(bz).max()
+add(bz*gate,0,0.11)
+st=bp(rng.standard_normal(N),800,5000); st/=np.abs(st).max()
+add(st*(0.25+0.75*(1-gate)),0,0.025)
+impact(w(1,4),0.35); whoosh(ps(1)-0.3,0.6,0.12)
+for j in range(4): click(ps(2)+0.3+0.6*j,0.08)
+riser(ps(2)+0.5,w(3,2),0.05); impact(w(3,2),0.45)
+add(bp(rng.standard_normal(int(1.6*SR)),300,2600)*0.6,0,0.05,ps(4))
+impact(w(4,0),0.3)
+for j in range(5): click(ps(5)+0.5*j,0.06)
+whoosh(ps(6)-0.2,0.8,0.1); heart(ps(6)+0.3,ps(7),0.14,74); impact(w(6,9),0.3)
+impact(w(7,2),0.35); riser(ps(7)+0.6,ps(8),0.04)
+heart(ps(8),ps(9),0.12,84)
+riser(ps(9),w(9,5),0.05); impact(w(9,5),0.5)
+impact(ps(10)+0.5,0.3); riser(ps(10)+0.6,end-1.4,0.04)
 bt=end-2.2; n=int(2.2*SR); tt=np.arange(n)/SR
 add(sum(np.sin(2*np.pi*f*tt)*g for f,g in [(523.3,1),(1046.5,.35),(1569.8,.15)])*np.exp(-tt*1.6),0,0.05,bt)
-out=np.stack([L,R],1); c=int(1.0*SR); k=np.linspace(0,1,c)[:,None]; out[-c:]=out[-c:]*(1-k)+out[:c]*k
+out=np.stack([L,R],1); c=int(1.0*SR); kk=np.linspace(0,1,c)[:,None]; out[-c:]=out[-c:]*(1-kk)+out[:c]*kk
 out/=np.abs(out).max()/0.8; sf.write("music.wav",out.astype(np.float32),SR); print("music ok",T)
