@@ -1,12 +1,13 @@
-# ---------------- Ep 040 scenes: UVB-76 "The Buzzer" - dark storm room, Soviet shortwave receiver with candle-orange dial, oscilloscope buzz, antenna masts in fog ----------------
+# ---------------- Ep 040 scenes: Lake Natron - blood-red alkaline lake, calcified birds posed on branches, candle-orange rim light ----------------
 WJ = json.load(open("words.json"))
 def wt(i, k): return WJ[str(i)][k][0]
-HL = set("radio buzzed 25 times minute 40 years shortwave 4625 uvb76 buzzer recorded 1982 buzzing stops voice strange words buzz returns 2001 voices behind open microphone channel marker doomsday signal comment one word experts russian military november silent two hours came back right now".split())
-REDW = {"stops", "doomsday", "silent", "military"}
-ORG = (255, 140, 40); MET = (34, 31, 28)
+HL = set("bird stone lake natron tanzania water blood red caustic ammonia sun 60 degrees celsius photographer shore dead birds bats stiff white salt branches alive egyptians mummies curse chemistry comment one word twist millions flamingos born deadly predators never leave keeps".split())
+REDW = {"dead", "blood", "red", "caustic", "deadly", "curse", "never"}
+ORG = (255, 140, 40); STONE = (206, 199, 186); PINK = (238, 118, 132)
 def PP(pts, s):
     if isinstance(pts[0], (int, float, np.floating)): return [v * s for v in pts]
     return [(x * s, y * s) for x, y in pts]
+def BB(a, b): return (min(a[0], b[0]), min(a[1], b[1]), max(a[0], b[0]), max(a[1], b[1]))
 def paint(arr, fn, col, a=1.0):
     m = sharp_img(lambda d, s: fn(d, s, (255, 255, 255)))[..., :1] / 255 * a
     arr[:] = arr * (1 - m) + m * np.array(col, np.float32)
@@ -15,6 +16,60 @@ def glow(arr, fn, col, blur=40, k=1.0):
     arr[:] = screen(arr, g * np.array(col, np.float32) * k)
 def fin_(arr, t):
     r = np.random.default_rng(int(t * 30)); arr += r.normal(0, 2.0, (1, 1, 1))
+def vgrad(arr, y0, y1, top, bot):
+    k = np.linspace(0, 1, y1 - y0)[:, None, None]
+    arr[y0:y1] = np.array(top, np.float32) * (1 - k) + np.array(bot, np.float32) * k
+_r = np.random.default_rng(40)
+SALT = [(_r.uniform(-200, 1280), _r.uniform(0, 1), _r.uniform(60, 260), _r.uniform(10, 40)) for _ in range(26)]
+def scene_bg(arr, t, hz=900, volc=True, sky=(26, 16, 20), haze=(110, 52, 38), lake=((150, 34, 28), (70, 12, 14)), salt=0.7, pan=0.0):
+    vgrad(arr, 0, hz, sky, haze); vgrad(arr, hz, H, *lake)
+    glow(arr, lambda d, s, c: d.ellipse(PP((300, hz - 260, 780, hz + 60), s), fill=c), ORG, 120, 0.55)
+    if volc:
+        paint(arr, lambda d, s, c: d.polygon(PP([(-60 + pan, hz), (380 + pan, hz - 430), (470 + pan, hz - 445), (930 + pan, hz)], s), fill=c), (34, 22, 24))
+    def sl(d, s, c):
+        for x, f, w_, h_ in SALT:
+            y = hz + 30 + f ** 1.7 * (H - hz); sc_ = 0.4 + f * 1.4; xx = (x + pan * (0.5 + f)) % 1500 - 200
+            d.ellipse(PP((xx, y, xx + w_ * sc_, y + h_ * sc_), s), fill=c)
+    if salt: paint(arr, sl, (228, 196, 186), salt)
+    def shim(d, s, c):
+        for j in range(9):
+            y = hz + 20 + j * 34 * (1 + j * 0.3); x = (t * 40 + j * 170) % 900 - 100
+            d.line(PP([(x, y), (x + 260, y)], s), fill=c, width=max(1, int(3 * s)))
+    glow(arr, shim, (255, 150, 90), 6, 0.5)
+    snow(arr, t, speed=0.15, drift=(0.15, -0.1), bright=0.25, color=(240, 180, 140))
+def bird(arr, x, y, sc, col=STONE, rim=0.8, flip=1, bow=1.0, cracks=True):
+    def P(px, py): return (x + px * sc * flip, y + py * sc)
+    neck = [(80, -20), (112, -90), (98, -160), (64, -205 + 30 * (1 - bow)), (70, -250 + 60 * (1 - bow))]
+    hx, hy = 80, -255 + 60 * (1 - bow)
+    def shape(d, s, c):
+        d.ellipse(PP(BB(P(-115, -62), P(115, 62)), s), fill=c)
+        d.polygon(PP([P(-100, -15), P(-180, 15), P(-100, 35)], s), fill=c)
+        d.line(PP([P(*q) for q in neck], s), fill=c, width=max(1, int(30 * sc * s)), joint="curve")
+        d.ellipse(PP(BB(P(hx - 32, hy - 22), P(hx + 32, hy + 22)), s), fill=c)
+        d.polygon(PP([P(hx + 22, hy - 12), P(hx + 70, hy), P(hx + 60, hy + 42), P(hx + 40, hy + 30)], s), fill=c)
+        d.line(PP([P(10, 50), P(16, 235)], s), fill=c, width=max(1, int(11 * sc * s))); d.line(PP([P(-20, 50), P(-34, 235)], s), fill=c, width=max(1, int(11 * sc * s)))
+    if rim: glow(arr, shape, ORG, 30, rim)
+    paint(arr, shape, col)
+    if cracks:
+        paint(arr, lambda d, s, c: [d.line(PP([P(*q) for q in L], s), fill=c, width=max(1, int(3 * sc * s))) for L in
+              [[(-60, -30), (-20, 0), (-35, 40)], [(20, -45), (50, -10), (40, 30)], [(100, -120), (88, -150)], [(-130, 10), (-100, 20)]]], (120, 110, 100), 0.8)
+        paint(arr, lambda d, s, c: d.ellipse(PP(BB(P(hx - 4, hy - 8), P(hx + 8, hy + 4)), s), fill=c), (40, 34, 30))
+    else:
+        paint(arr, lambda d, s, c: d.polygon(PP([P(hx + 55, hy + 5), P(hx + 70, hy), P(hx + 60, hy + 42), P(hx + 50, hy + 32)], s), fill=c), (20, 16, 16))
+def branch(arr, x, y, sc, L=420, rim=0.4):
+    def fn(d, s, c):
+        d.line(PP([(x - L * sc, y + 30 * sc), (x, y), (x + L * sc, y - 25 * sc)], s), fill=c, width=max(1, int(26 * sc * s)), joint="curve")
+        for dx, dy in ((-0.6, -1), (0.5, -1.1), (0.8, 0.9)): d.line(PP([(x + dx * L * sc * 0.7, y), (x + dx * L * sc * 0.9, y + dy * 120 * sc)], s), fill=c, width=max(1, int(10 * sc * s)))
+    if rim: glow(arr, fn, ORG, 30, rim)
+    paint(arr, fn, (20, 13, 12))
+def bat(arr, x, y, sc, rim=0.6):
+    def fn(d, s, c):
+        d.ellipse(PP((x - 26 * sc, y - 60 * sc, x + 26 * sc, y + 60 * sc), s), fill=c)
+        for sg in (-1, 1):
+            d.polygon(PP([(x, y - 40 * sc), (x + sg * 250 * sc, y - 90 * sc), (x + sg * 210 * sc, y - 10 * sc), (x + sg * 160 * sc, y + 10 * sc), (x + sg * 110 * sc, y + 5 * sc), (x + sg * 60 * sc, y + 30 * sc), (x, y + 20 * sc)], s), fill=c)
+        d.polygon(PP([(x - 22 * sc, y - 55 * sc), (x - 14 * sc, y - 95 * sc), (x - 4 * sc, y - 60 * sc)], s), fill=c); d.polygon(PP([(x + 22 * sc, y - 55 * sc), (x + 14 * sc, y - 95 * sc), (x + 4 * sc, y - 60 * sc)], s), fill=c)
+    if rim: glow(arr, fn, ORG, 25, rim)
+    paint(arr, fn, (196, 188, 176))
 def big(img, t, t0, text, x, y, size, col, t1=None, stroke=(0, 0, 0)):
     if t < t0 or (t1 is not None and t > t1): return
     k = 1.0 if t0 < 0 else eout((t - t0) / 0.15); sc = 1.4 - 0.4 * k
@@ -26,168 +81,134 @@ def big(img, t, t0, text, x, y, size, col, t1=None, stroke=(0, 0, 0)):
 def hud(img, t):
     d = ImageDraw.Draw(img); f = font(FONT_SMB, 32)
     if int(t * 2) % 2 == 0: d.ellipse((92, 112, 116, 136), fill=RED + (255,))
-    d.text((130, 106), "CASE FILE · XOCHIMILCO · RECREATION", font=f, fill=WHITE + (230,), stroke_width=3, stroke_fill=(0, 0, 0, 200))
+    d.text((130, 106), "CASE FILE · LAKE NATRON · RECREATION", font=f, fill=WHITE + (230,), stroke_width=3, stroke_fill=(0, 0, 0, 200))
 def tg(img, t, t0, text, y=170, col=AMBER):
     if t < t0: return
     n = int(len(text) * min(1, (t - t0) / 0.45)); ImageDraw.Draw(img).text((96, y), text[:n], font=font(FONT_SMB, 36), fill=col + (255,), stroke_width=3, stroke_fill=(0, 0, 0, 220))
 
-def fin_(arr, t):
-    r = np.random.default_rng(int(t * 30)); arr += r.normal(0, 2.2, (1, 1, 1))
-OFF = [(wt(3, 2), wt(5, 6) + 0.1), (wt(9, 5), ps(10) + 0.5)]
-BP = TOTAL / round(TOTAL / 2.4)
-def BUZZ(t):
-    for a, b in OFF:
-        if a <= t < b: return 0.0
-    ph = (t % BP)
-    return 1.0 if ph < BP / 2 else 0.0
-def room(arr, t, top=(10, 11, 16), bot=(26, 20, 18)):
-    arr[:] = grad(top, bot)
-    if int(t * 7) % 53 == 0: arr[:] = screen(arr, np.full((1, 1, 3), 60, np.float32))  # lightning flicker
-    for j in range(2):
-        x = ((t * (30 + j * 14) + j * 500) % 1700) - 320
-        glow(arr, lambda d, s, c, x=x, j=j: d.ellipse(PP((x, 1350 + j * 200, x + 800, 1650 + j * 200), s), fill=c), (60, 60, 70), 90, 0.45)
-    snow(arr, t, speed=0.2, drift=(0.05, 0.25), bright=0.25, color=(170, 160, 150))
-def radio(arr, t, cx=540, cy=870, sc=0.8, f=4625, lit=1.0):
-    def P(x, y): return (cx + x * sc, cy + y * sc)
-    def body(d, s, c): d.rounded_rectangle(PP((*P(-480, -330), *P(480, 330)), s), radius=int(40 * sc * s), fill=c)
-    glow(arr, body, ORG, 50, 0.25 * lit); paint(arr, body, MET)
-    def win(d, s, c): d.rectangle(PP((*P(-420, -270), *P(420, -40)), s), fill=c)
-    paint(arr, win, (int(120 * lit) + 20, int(60 * lit) + 12, 14)); glow(arr, win, ORG, 30, 0.5 * lit)
-    def ticks(d, s, c):
-        fs = font(FONT_SMB, max(8, int(30 * sc * s)))
-        for k in range(41):
-            x = -400 + k * 20; L = 40 if k % 5 == 0 else 20
-            d.line(PP([P(x, -250), P(x, -250 + L)], s), fill=c, width=max(1, int(3 * s)))
-            if k % 10 == 0: d.text(PP(P(x - 36, -190), s), str(4000 + k * 25), font=fs, fill=c)
-    paint(arr, ticks, (40, 20, 8), 0.9)
-    nx = -400 + (f - 4000) / 1000 * 800
-    def needle(d, s, c): d.line(PP([P(nx, -275), P(nx, -35)], s), fill=c, width=max(1, int(8 * sc * s)))
-    glow(arr, needle, (255, 60, 40), 16, 1.0); paint(arr, needle, (255, 70, 50))
-    def grille(d, s, c):
-        for k in range(9): d.line(PP([P(-140, 20 + k * 30), P(140, 20 + k * 30)], s), fill=c, width=max(1, int(8 * sc * s)))
-    paint(arr, grille, (14, 12, 11))
-    for kx, rot in ((-300, t * 0.4), (300, -t * 0.25)):
-        def knob(d, s, c, kx=kx): d.ellipse(PP((*P(kx - 95, 60), *P(kx + 95, 250)), s), fill=c)
-        paint(arr, knob, (20, 18, 16)); glow(arr, knob, ORG, 20, 0.2 * lit)
-        def mark(d, s, c, kx=kx, rot=rot): d.line(PP([P(kx, 155), P(kx + 80 * math.sin(rot), 155 - 80 * math.cos(rot))], s), fill=c, width=max(1, int(8 * sc * s)))
-        paint(arr, mark, (230, 200, 160))
-    lamp = BUZZ(t)
-    def led(d, s, c): d.ellipse(PP((*P(400, 260), *P(440, 300)), s), fill=c)
-    glow(arr, led, (255, 40, 30), 18, 1.2 * lamp); paint(arr, led, (90 + 165 * lamp, 20, 20))
-def scope(arr, t, x0=90, y0=1400, w=900, h=260, mode="buzz", col=(255, 160, 60)):
-    def frame_(d, s, c): d.rounded_rectangle(PP((x0, y0, x0 + w, y0 + h), s), radius=int(18 * s), fill=c)
-    paint(arr, frame_, (6, 10, 8), 0.85)
-    def grid(d, s, c):
-        for k in range(1, 6): d.line(PP([(x0 + k * w / 6, y0), (x0 + k * w / 6, y0 + h)], s), fill=c, width=1)
-        d.line(PP([(x0, y0 + h / 2), (x0 + w, y0 + h / 2)], s), fill=c, width=1)
-    paint(arr, grid, (40, 60, 50), 0.6)
-    n = 160; pts = []
-    for k in range(n + 1):
-        x = x0 + k * w / n; tt = t - (n - k) * 0.004
-        if mode == "flat": a = 0.03 * math.sin(k * 0.9 + t * 40)
-        elif mode == "voice": a = 0.8 * math.sin(k * 0.45 + t * 25) * abs(math.sin(k * 0.08 + t * 6)) * (0.4 + 0.6 * abs(math.sin(t * 9)))
-        else:
-            b = BUZZ(t); a = b * (0.85 * (((k * 0.37 + t * 60) % 2) - 1) + 0.15 * math.sin(k * 3.1)) + 0.03 * math.sin(k + t * 30)
-        pts.append((x, y0 + h / 2 - a * h * 0.42))
-    def line(d, s, c): d.line(PP(pts, s), fill=c, width=max(1, int(5 * s)))
-    glow(arr, line, col, 14, 1.0); paint(arr, line, tuple(min(255, v + 60) for v in col))
-def mast(arr, t, x, base, h, k=1.0):
-    def m(d, s, c):
-        d.line(PP([(x - 60, base), (x, base - h), (x + 60, base)], s), fill=c, width=int(6 * s) + 1)
-        for j in range(1, 10):
-            y = base - h * j / 10; ww = 60 * (1 - j / 10)
-            d.line(PP([(x - ww, y), (x + ww, y - h / 10)], s), fill=c, width=int(3 * s) + 1); d.line(PP([(x + ww, y), (x - ww, y - h / 10)], s), fill=c, width=int(3 * s) + 1)
-    paint(arr, m, (8, 8, 10))
-    if int(t * 1.5 + x) % 2 == 0:
-        glow(arr, lambda d, s, c: d.ellipse(PP((x - 14, base - h - 14, x + 14, base - h + 14), s), fill=c), (255, 40, 30), 24, 1.4 * k)
-def hud(img, t):
-    d = ImageDraw.Draw(img); f = font(FONT_SMB, 32)
-    if int(t * 2) % 2 == 0: d.ellipse((92, 112, 116, 136), fill=RED + (255,))
-    d.text((130, 106), "4625 kHz · SOUND RECREATED", font=f, fill=WHITE + (230,), stroke_width=3, stroke_fill=(0, 0, 0, 200))
-def tg(img, t, t0, text, y=170, col=AMBER):
-    if t < t0: return
-    n = int(len(text) * min(1, (t - t0) / 0.45)); ImageDraw.Draw(img).text((96, y), text[:n], font=font(FONT_SMB, 36), fill=col + (255,), stroke_width=3, stroke_fill=(0, 0, 0, 220))
-
-# ---------------- hook / loop target: close-up of the receiver, buzzing ----------------
+# ---------------- hook / loop target: close-up of the calcified flamingo ----------------
+def hook_bg(arr, t, u):
+    scene_bg(arr, t, 1250, volc=False, salt=0.5); branch(arr, 520, 1560, 1.6, 520)
+    bird(arr, 560, 1180, 2.25 + 0.03 * max(u, 0), rim=1.0, bow=0.85)
 def s_hook(t, arr, img, u):
-    room(arr, t); radio(arr, t, 540, 900, 1.0 + 0.04 * max(u, 0)); scope(arr, t, 90, 1420, 900, 260)
+    hook_bg(arr, t, u); fin_(arr, t)
+    return [lambda: hud(img, t), lambda: big(img, t, -1, "TURNED", 540, 300, 210, WHITE), lambda: big(img, t, -1, "TO STONE?", 540, 510, 200, RED)]
+
+def s_place(t, arr, img, t0):
+    lt = t - t0; scene_bg(arr, t, 1000, pan=-40 * lt)
+    paint(arr, lambda d, s, c: [d.line(PP([(150 + j * 60 + 30 * lt, 760 + 12 * math.sin(j)), (180 + j * 60 + 30 * lt, 750)], s), fill=c, width=int(5 * s) + 1) for j in range(8)], (30, 20, 22), 0.6)
     fin_(arr, t)
-    return [lambda: hud(img, t), lambda: big(img, t, -1, "25 BUZZES", 540, 260, 190, WHITE), lambda: big(img, t, -1, "A MINUTE", 540, 450, 170, AMBER)]
-def s_freq(t, arr, img, t0):
-    lt = t - t0; f = 4100 + 525 * eout(lt / 1.6)
-    room(arr, t); radio(arr, t, 540 - 220 * ease(lt / 3), 930, 1.55, f); fin_(arr, t)
-    return [lambda: hud(img, t), lambda: big(img, t, t0 + 0.2, f"{int(f)} kHz", 540, 300, 170, AMBER, t1=wt(1, 2)),
-            lambda: big(img, t, wt(1, 2), "UVB-76", 540, 300, 210, WHITE), lambda: big(img, t, wt(1, 4), "THE BUZZER", 540, 1500, 150, RED)]
-def reel(arr, t, cx, cy, r, sp):
-    def rr(d, s, c):
-        d.ellipse(PP((cx - r, cy - r, cx + r, cy + r), s), outline=c, width=int(16 * s) + 1)
-        for k in range(3):
-            a = t * sp + k * 2.094; d.line(PP([(cx, cy), (cx + r * 0.9 * math.cos(a), cy + r * 0.9 * math.sin(a))], s), fill=c, width=int(14 * s) + 1)
-    glow(arr, rr, ORG, 25, 0.5); paint(arr, rr, (150, 120, 90))
-def s_1982(t, arr, img, t0):
-    lt = t - t0; room(arr, t, (14, 12, 12), (30, 22, 16))
-    paint(arr, lambda d, s, c: d.rounded_rectangle(PP((90, 560, 990, 1150), s), radius=int(30 * s), fill=c), MET)
-    reel(arr, t, 320, 830, 190, 3.0); reel(arr, t, 760, 830, 190, 3.0)
-    paint(arr, lambda d, s, c: d.line(PP([(320, 1020), (540, 1080), (760, 1020)], s), fill=c, width=int(6 * s) + 1), (60, 40, 30))
-    scope(arr, t, 90, 1420, 900, 220); fin_(arr, t)
-    return [lambda: hud(img, t), lambda: big(img, t, wt(2, 4), "1982", 540, 330, 260, AMBER), lambda: tg(img, t, t0 + 0.2, "EARLIEST KNOWN RECORDING", 1700, WHITE)]
-def s_stop(t, arr, img, t0):
-    lt = t - t0; room(arr, t, (6, 6, 9), (14, 12, 12)); radio(arr, t, 540, 900, 1.0 + 0.08 * lt, lit=max(0.15, 1 - lt * 0.6) if t > wt(3, 2) else 1.0)
-    scope(arr, t, 90, 1420, 900, 260, "buzz", (255, 70, 50)); fin_(arr, t)
-    return [lambda: hud(img, t), lambda: big(img, t, wt(3, 2), "SILENCE", 540, 330, 220, RED)]
-def s_voice(t, arr, img, t0):
-    lt = t - t0; room(arr, t, (6, 8, 12), (12, 16, 22))
-    def spk(d, s, c): d.ellipse(PP((240, 520, 840, 1120), s), fill=c)
-    paint(arr, spk, (20, 18, 16)); glow(arr, spk, (90, 230, 255), 40, 0.3 + 0.3 * abs(math.sin(t * 9)))
-    def gr(d, s, c):
-        for k in range(15): d.line(PP([(280, 560 + k * 37), (800, 560 + k * 37)], s), fill=c, width=int(10 * s) + 1)
-    paint(arr, gr, (8, 8, 8), 0.8)
-    scope(arr, t, 90, 1420, 900, 260, "voice", (90, 230, 255)); fin_(arr, t)
-    return [lambda: hud(img, t), lambda: big(img, t, wt(4, 0), "M-D-ZH-B", 540, 330, 200, CYAN), lambda: tg(img, t, t0, "— RADIO OPERATOR (VOICE RECREATED) —", 1720, CYAN)]
-WORDS = ["MDZhB 48 445 ZHUBOSHIP", "MDZhB 89 135 VADLAMRIS", "MDZhB 21 470 NEZHDOKOT", "MDZhB 63 818 PUTOLETKA"]
-def s_words(t, arr, img, t0):
-    lt = t - t0; room(arr, t, (14, 12, 10), (34, 26, 18))
-    def paper(d, s, c): d.polygon(PP([(160, 500), (940, 540), (900, 1160), (130, 1120)], s), fill=c)
-    paint(arr, paper, (190, 175, 145)); glow(arr, paper, ORG, 60, 0.25)
-    def txt(d, s, c):
-        fs = font(FONT_SMB, int(40 * s)); n = int(lt / 0.6) + 1
-        for k, w_ in enumerate(WORDS[:n]): d.text(PP((200, 600 + k * 120 + k * 6), s), w_, font=fs, fill=c)
-    paint(arr, txt, (30, 22, 18)); scope(arr, t, 90, 1420, 900, 220, "buzz" if t > wt(5, 6) else "flat"); fin_(arr, t)
-    return [lambda: hud(img, t), lambda: tg(img, t, t0, "RECREATION · EXAMPLE WORDS, NOT REAL LOGS", 1700, WHITE),
-            lambda: big(img, t, wt(5, 6), "BUZZ IS BACK", 540, 330, 160, AMBER)]
-def s_mic(t, arr, img, t0):
-    lt = t - t0; room(arr, t, (8, 8, 12), (20, 16, 14))
-    def mic(d, s, c):
-        d.rounded_rectangle(PP((420, 520, 660, 960), s), radius=int(120 * s), fill=c)
-        d.rectangle(PP((525, 960, 555, 1300), s), fill=c); d.rectangle(PP((380, 1300, 700, 1340), s), fill=c)
-    glow(arr, mic, ORG, 40, 0.7); paint(arr, mic, (40, 36, 34))
-    paint(arr, lambda d, s, c: [d.line(PP([(440, 580 + k * 40), (640, 580 + k * 40)], s), fill=c, width=int(5 * s) + 1) for k in range(9)], (90, 80, 70))
-    if int(t * 2) % 2 == 0: glow(arr, lambda d, s, c: d.ellipse(PP((600, 470, 640, 510), s), fill=c), (255, 40, 30), 20, 1.5)
+    return [lambda: hud(img, t), lambda: big(img, t, wt(1, 0), "LAKE NATRON", 540, 330, 190, WHITE), lambda: tg(img, t, wt(1, 2), "NORTHERN TANZANIA · EAST AFRICA", 470, AMBER)]
+
+def s_red(t, arr, img, t0):
+    lt = t - t0; scene_bg(arr, t, 520, volc=False, lake=((175, 36, 30), (90, 14, 16)), salt=0.4, pan=-60 * lt)
+    def rip(d, s, c):
+        for j in range(5):
+            r_ = ((lt * 120 + j * 90) % 450); d.ellipse(PP((540 - r_ * 1.6, 1250 - r_ * 0.4, 540 + r_ * 1.6, 1250 + r_ * 0.4), s), outline=c, width=int(4 * s) + 1)
+    glow(arr, rip, (255, 120, 90), 8, 0.6)
     fin_(arr, t)
-    return [lambda: hud(img, t), lambda: big(img, t, wt(6, 1), "2001", 540, 300, 240, AMBER, t1=wt(6, 9)), lambda: big(img, t, wt(6, 9), "OPEN MIC?", 540, 300, 200, RED)]
+    return [lambda: hud(img, t), lambda: big(img, t, wt(2, 3), "BLOOD RED", 540, 330, 220, RED)]
+
+def gauge(arr, val, lo, hi, k):
+    cx, cy, R = 540, 1640, 300
+    paint(arr, lambda d, s, c: d.ellipse(PP((cx - R, cy - R, cx + R, cy + R), s), fill=c), (14, 10, 12), 0.85)
+    glow(arr, lambda d, s, c: d.arc(PP((cx - R, cy - R, cx + R, cy + R), s), 180, 360, fill=c, width=int(18 * s) + 1), ORG, 20, 1.0)
+    v = lo + (val - lo) * eout(k); ang = math.pi * (1 - (v - lo) / (hi - lo))
+    paint(arr, lambda d, s, c: d.line(PP([(cx, cy), (cx + R * 0.85 * math.cos(ang), cy - R * 0.85 * math.sin(ang))], s), fill=c, width=int(14 * s) + 1), (255, 70, 50))
+    return v
+def s_caustic(t, arr, img, t0):
+    lt = t - t0; scene_bg(arr, t, 700, salt=0.5, pan=-30 * lt); v = gauge(arr, 10.5, 7, 12, lt / 1.2); fin_(arr, t)
+    return [lambda: hud(img, t), lambda: big(img, t, wt(3, 2), "CAUSTIC", 540, 330, 210, RED), lambda: big(img, t, -1, f"pH {v:.1f}", 540, 1560, 110, WHITE),
+            lambda: tg(img, t, wt(3, 3), "pH 10.5+ · STRONGLY ALKALINE", 480, AMBER)]
+
+def s_heat(t, arr, img, t0):
+    lt = t - t0; scene_bg(arr, t, 760, haze=(170, 70, 40), pan=-30 * lt)
+    arr[:] = arr * (1 + 0.04 * np.sin(np.arange(H)[:, None, None] / 9 + lt * 12))
+    k = ease((t - ps(4)) / 2.2); top = 1500 - 700 * k
+    paint(arr, lambda d, s, c: d.rounded_rectangle(PP((500, 780, 580, 1520), s), radius=int(40 * s), fill=c), (30, 22, 22), 0.9)
+    glow(arr, lambda d, s, c: (d.rectangle(PP((520, top, 560, 1500), s), fill=c), d.ellipse(PP((480, 1460, 600, 1580), s), fill=c)), (255, 60, 40), 16, 1.4)
+    fin_(arr, t)
+    return [lambda: hud(img, t), lambda: big(img, t, wt(4, 7), "60°C", 540, 360, 260, AMBER), lambda: tg(img, t, wt(4, 8), "≈ 140°F IN THE SHALLOWS", 520, WHITE)]
+
+def s_shore(t, arr, img, t0):
+    lt = t - t0; scene_bg(arr, t, 820, lake=((210, 175, 160), (150, 120, 110)), salt=0, pan=-80 * lt)
+    paint(arr, lambda d, s, c: d.polygon(PP([(0, 1000), (1080, 930), (1080, 1080), (0, 1150)], s), fill=c), (150, 34, 28))
+    def steps(d, s, c):
+        for j in range(8):
+            x = 1180 - j * 150 - 90 * lt; y = 1650 - j * 70 + (j % 2) * 40
+            d.ellipse(PP((x, y, x + 60, y + 26), s), fill=c)
+    paint(arr, steps, (110, 90, 84), 0.9)
+    bird(arr, 300 - 60 * lt, 1420, 0.6, rim=0.5, bow=0.2); bat(arr, 820 - 60 * lt, 1300, 0.45)
+    fin_(arr, t)
+    return [lambda: hud(img, t), lambda: tg(img, t, wt(5, 1), "PHOTOGRAPHER NICK BRANDT", 300, AMBER), lambda: big(img, t, wt(5, 8), "THE DEAD", 540, 480, 200, RED)]
+
+def s_dead(t, arr, img, t0):
+    lt = t - t0; vgrad(arr, 0, H, (200, 170, 160), (120, 92, 86))
+    paint(arr, lambda d, s, c: [d.ellipse(PP((x, y, x + 300, y + 60), s), fill=c) for x, y in ((80, 600), (500, 900), (120, 1500), (620, 1700))], (236, 220, 210), 0.8)
+    if t < wt(6, 1) - 0.05: bird(arr, 520, 1500, 1.5 + 0.05 * lt, rim=0.6, bow=0.0)
+    else: bat(arr, 540, 1560, 1.5 + 0.05 * lt, rim=0.7)
+    arr *= 0.78; fin_(arr, t)
+    return [lambda: hud(img, t), lambda: big(img, t, wt(6, 0), "BIRDS", 540, 330, 210, WHITE, t1=wt(6, 1) - 0.05), lambda: big(img, t, wt(6, 1), "BATS", 540, 330, 210, WHITE, t1=wt(6, 2) - 0.05),
+            lambda: big(img, t, wt(6, 2), "STIFF AS STONE", 540, 330, 170, RED)]
+
+def s_branch(t, arr, img, t0):
+    lt = t - t0; scene_bg(arr, t, 1100, pan=-50 * lt)
+    branch(arr, 540, 1460, 1.0, 560)
+    bird(arr, 330, 1230, 0.9, rim=0.7, bow=0.9); bird(arr, 760, 1210, 0.85, rim=0.7, bow=0.6, flip=-1)
+    bat(arr, 560, 1560, 0.5, rim=0.4)
+    fin_(arr, t)
+    return [lambda: hud(img, t), lambda: big(img, t, wt(7, 8), "STILL ALIVE?", 540, 340, 200, WHITE), lambda: tg(img, t, wt(7, 1), "POSED BY THE PHOTOGRAPHER", 500, AMBER)]
+
+def s_natron(t, arr, img, t0):
+    lt = t - t0; arr[:] = grad((20, 14, 10), (52, 34, 18))
+    def sar(d, s, c):
+        d.ellipse(PP((390, 560, 690, 860), s), fill=c); d.polygon(PP([(380, 720), (700, 720), (660, 1600), (420, 1600)], s), fill=c)
+    glow(arr, sar, ORG, 50, 1.0); paint(arr, sar, (176, 128, 52))
+    paint(arr, lambda d, s, c: d.ellipse(PP((450, 620, 630, 830), s), fill=c), (120, 84, 34))
+    paint(arr, lambda d, s, c: [d.line(PP([(420 + j * 6, 900 + j * 80), (660 - j * 6, 900 + j * 80)], s), fill=c, width=int(6 * s) + 1) for j in range(9)], (90, 62, 24))
+    snow(arr, t, speed=0.1, bright=0.3, color=(255, 200, 140)); fin_(arr, t)
+    return [lambda: hud(img, t), lambda: big(img, t, wt(8, 3), "NATRON", 540, 330, 230, AMBER), lambda: tg(img, t, wt(8, 6), "USED IN ANCIENT EGYPTIAN MUMMIFICATION", 1700, WHITE)]
+
 def s_question(t, arr, img, t0):
-    lt = t - t0; room(arr, t); radio(arr, t, 540, 900, 1.0 + 0.04 * lt)
-    arr[:, :W // 2] *= np.array([1.35, 0.85, 0.55], np.float32); arr[:, W // 2:] *= np.array([0.6, 0.85, 1.4], np.float32)
+    lt = t - t0; hook_bg(arr, t, lt)
+    arr[:, :W // 2] *= np.array([1.35, 0.8, 0.55], np.float32); arr[:, W // 2:] *= np.array([0.6, 0.85, 1.4], np.float32)
     fin_(arr, t)
-    return [lambda: hud(img, t), lambda: big(img, t, wt(7, 0), "MARKER", 540, 260, 200, AMBER), lambda: big(img, t, wt(7, 2), "OR DOOMSDAY?", 540, 450, 170, CYAN),
-            lambda: big(img, t, wt(7, 4), "COMMENT ONE WORD", 540, 1720, 110, AMBER)]
-def s_military(t, arr, img, t0):
-    lt = t - t0; room(arr, t, (12, 14, 20), (40, 30, 26))
-    for x, h in ((200, 900), (540, 1200), (880, 1000)): mast(arr, t, x + 30 * math.sin(lt * 0.3), 1900, h)
+    return [lambda: hud(img, t), lambda: big(img, t, wt(9, 0), "CURSE", 540, 300, 210, AMBER), lambda: big(img, t, wt(9, 1), "OR CHEMISTRY?", 540, 500, 170, CYAN),
+            lambda: big(img, t, wt(9, 3), "COMMENT ONE WORD", 540, 1750, 110, AMBER)]
+
+FLOCK = [(_r.uniform(-100, 1180), _r.uniform(0, 1)) for _ in range(46)]
+def flock(arr, t, lt, hz):
+    for x, f in sorted(FLOCK, key=lambda q: q[1]):
+        y = hz + 60 + f ** 1.5 * 700; sc = 0.12 + 0.35 * f; xx = x + 20 * math.sin(lt + x)
+        bird(arr, xx, y, sc, col=PINK, rim=0.0, bow=0.0, cracks=False, flip=1 if int(x) % 2 else -1)
+def s_twist(t, arr, img, t0):
+    lt = t - t0; scene_bg(arr, t, 1000, sky=(40, 24, 30), haze=(190, 90, 70), pan=-20 * lt)
+    bird(arr, 560, 1560, 1.3 + 0.1 * lt, col=PINK, rim=0.9, bow=0.0, cracks=False); arr *= 1 + 0.6 * max(0, 1 - lt / 0.25); fin_(arr, t)
+    return [lambda: hud(img, t), lambda: big(img, t, wt(10, 2), "THE TWIST", 540, 360, 230, AMBER)]
+def s_flock(t, arr, img, t0):
+    lt = t - t0; scene_bg(arr, t, 900, sky=(40, 24, 30), haze=(190, 90, 70), salt=0.5, pan=-40 * lt); flock(arr, t, lt, 900); fin_(arr, t)
+    return [lambda: hud(img, t), lambda: big(img, t, wt(11, 0), "MILLIONS", 540, 330, 230, PINK), lambda: tg(img, t, wt(11, 3), "~75% OF ALL LESSER FLAMINGOS HATCH HERE", 480, WHITE)]
+def s_safe(t, arr, img, t0):
+    lt = t - t0; scene_bg(arr, t, 820, salt=0.3, pan=-30 * lt)
+    paint(arr, lambda d, s, c: d.ellipse(PP((420, 1040, 1180, 1260), s), fill=c), (196, 170, 156))
+    paint(arr, lambda d, s, c: [d.ellipse(PP((x, 1100 + (x % 3) * 20, x + 70, 1140 + (x % 3) * 20), s), fill=c) for x in range(520, 1080, 110)], (120, 90, 80))
+    for x in range(560, 1080, 130): bird(arr, x, 1060, 0.28, col=PINK, rim=0, bow=0, cracks=False)
+    def hy(d, s, c):
+        x, y = 150, 1620
+        d.ellipse(PP((x - 120, y - 60, x + 120, y + 40), s), fill=c); d.ellipse(PP((x + 90, y - 100, x + 190, y - 20), s), fill=c)
+        for dx in (-90, -40, 50, 100): d.line(PP([(x + dx, y), (x + dx, y + 130)], s), fill=c, width=int(16 * s) + 1)
+    glow(arr, hy, ORG, 20, 0.5); paint(arr, hy, (16, 10, 10))
     fin_(arr, t)
-    return [lambda: hud(img, t), lambda: big(img, t, wt(8, 4), "RUSSIAN", 540, 300, 210, WHITE), lambda: big(img, t, wt(8, 5), "MILITARY?", 540, 500, 200, RED),
-            lambda: tg(img, t, t0, "BELIEVED SITE: NEAR MOSCOW", 1700, AMBER)]
-def s_silent(t, arr, img, t0):
-    lt = t - t0; room(arr, t, (5, 5, 8), (12, 10, 10)); radio(arr, t, 540, 900, 1.0 + 0.06 * lt, lit=0.25 if t > wt(9, 5) else 1.0)
-    scope(arr, t, 90, 1420, 900, 260, "buzz", (255, 70, 50)); fin_(arr, t)
-    return [lambda: hud(img, t), lambda: big(img, t, wt(9, 2), "NOV 2026", 540, 300, 200, AMBER, t1=wt(9, 5)), lambda: big(img, t, wt(9, 5), "SILENT", 540, 300, 230, RED),
-            lambda: big(img, t, wt(9, 8), "2 HOURS", 540, 490, 170, WHITE)]
-LOOPCUT = 1.4
+    return [lambda: hud(img, t), lambda: big(img, t, wt(12, 4), "NO PREDATORS", 540, 340, 190, WHITE), lambda: tg(img, t, wt(12, 5), "PREDATORS AVOID THE CAUSTIC WATER", 480, AMBER)]
+
+LOOPCUT = 1.6
 def s_loop(t, arr, img, t0):
     u = t - TOTAL
     if t < TOTAL - LOOPCUT:
-        lt = t - t0; room(arr, t); radio(arr, t, 540, 900, 1.12 - 0.08 * ease(lt / 1.5)); scope(arr, t, 90, 1420, 900, 260); fin_(arr, t)
-        return [lambda: hud(img, t), lambda: big(img, t, wt(10, 0), "IT CAME BACK", 540, 330, 170, AMBER)]
+        lt = t - t0; scene_bg(arr, t, 1250, volc=False, salt=0.5); branch(arr, 520, 1560, 1.6, 520)
+        bird(arr, 560, 1180, 1.6 + 0.4 * ease(lt / 3), rim=0.6 + 0.4 * min(1, lt / 2), bow=0.85)
+        fin_(arr, t)
+        return [lambda: hud(img, t), lambda: big(img, t, wt(13, 2), "NEVER LEAVE", 540, 330, 200, RED)]
     out = s_hook(t, arr, img, u)
     a = 1 - ease((t - (TOTAL - 0.35)) / 0.3)
     def endtxt():
@@ -201,12 +222,14 @@ def s_loop(t, arr, img, t0):
         c(1760, "NEW DECLASSIFIED CASE EVERY DAY", font(FONT_SMB, 42), WHITE)
         lay.putalpha(lay.split()[3].point(lambda v: int(v * a))); img.alpha_composite(lay)
     return out + [endtxt]
+
 def ZOOM(t, a, b, lt, si):
     if si == 0: return 1.045 + 0.04 * ease(t / 5)
     if si == len(SC) - 1: return 1.005 + 0.04 * ease((t - TOTAL + 5) / 5)
     punch = 0.12 if int(lt / 1.5) % 2 else 0.0
     return 1.005 + punch + 0.04 * ease(lt / max(1, b - a))
-_B = [0.0, ps(1) - 0.1, ps(2) - 0.1, ps(3) - 0.1, ps(4) - 0.15, ps(5) - 0.1, ps(6) - 0.15, ps(7) - 0.1, ps(8) - 0.1, ps(9) - 0.15, ps(10) - 0.1, TOTAL]
-_F = [lambda t, a, i: s_hook(t, a, i, t), s_freq, s_1982, s_stop, s_voice, s_words, s_mic, s_question, s_military, s_silent, s_loop]
+
+_B = [0.0] + [ps(i) - 0.12 for i in range(1, 14)] + [TOTAL]
+_F = [lambda t, a, i: s_hook(t, a, i, t), s_place, s_red, s_caustic, s_heat, s_shore, s_dead, s_branch, s_natron, s_question, s_twist, s_flock, s_safe, s_loop]
 SC = [(_B[j], _B[j + 1], (_F[0] if j == 0 else (lambda f, t0: (lambda t, a, i: f(t, a, i, t0)))(_F[j], _B[j]))) for j in range(len(_F))]
-IMPACTS = [wt(1, 4), wt(3, 2), wt(4, 0), wt(6, 9), wt(7, 2), wt(9, 5)]
+IMPACTS = [wt(0, 8), wt(4, 7), wt(6, 4), wt(8, 3), wt(9, 2), ps(11)]

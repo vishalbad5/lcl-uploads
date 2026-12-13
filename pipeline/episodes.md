@@ -67,6 +67,7 @@ Tip: works in the built-in browser only when the pane is wide (about 750 px or m
 | dx5K_6aQlp4 (Ep 037 Max Headroom, public 10 Dec 19:30) | Prankster or genius? Comment one word 👇 | no |
 | 4ZaSOUU812M (Ep 038 Phineas Gage, public 11 Dec 19:30) | Changed man or exaggerated legend? Comment one word 👇 | no |
 | _Of4-Lr6WyI (Ep 039 Island of the Dolls, public 12 Dec 19:30) | Grief or ghost? Comment one word 👇 | no |
+| zyLKLn_-74o (Ep 040 Lake Natron, public 13 Dec 19:30) | Curse or chemistry? Comment one word 👇 | no |
 | h5vaiUPFSvI (Ep 040 UVB-76, public 13 Dec 19:30; related video Ep 011) | Marker or doomsday? Comment one word 👇 | no |
 | (Ep 014, uploaded by hand, ID not logged) | Fate… or pure luck? 👇 | yes (pinned by Vishal) |
 
@@ -89,6 +90,7 @@ Tip: works in the built-in browser only when the pane is wide (about 750 px or m
 | 037 | Max Headroom signal hijacking, Chicago 1987, never caught - lane 6, built 8 Dec | 8e117c58-9cf4-4a2d-9519-cc2a20b84308 | 2026-12-10 19:30 IST: IG SCHEDULED 9 Dec; YT UPLOADED dx5K_6aQlp4 (private until 19:30 IST 10 Dec, 3rd attempt after rateLimitExceeded) | YouTube + Instagram | Prankster or genius? Comment one word 👇 |
 | 038 | Phineas Gage, 13-lb iron rod through his skull (Vermont 1848) - built 9 Dec (daily one-a-day run), title "Iron Bar Through His Skull. He Lived \| Phineas Gage" | ae07ba72-aca9-48af-8f8d-4161c4829bc0 | 2026-12-11 19:30 IST: IG SCHEDULED 9 Dec; YT UPLOADED 4ZaSOUU812M (private until 19:30 IST 11 Dec). IG thumbnail image post 2bae8f0b scheduled 15 Dec 10:00 IST | YouTube + Instagram | Changed or legend? Comment one word 👇 |
 | 039 | Island of the Dolls, Xochimilco (Don Julián Santana Barrera; drowned-girl legend unverified; found dead in canal 2001) - lane 2, built 10 Dec, title "Hundreds of Rotting Dolls Hang From This Island's Trees" | f9afec8c-9ae0-43ae-bd5a-1a727d7033c7 | 2026-12-12 19:30 IST: IG SCHEDULED; YT UPLOADED _Of4-Lr6WyI (private until 19:30 IST 12 Dec). IG thumbnail image post 304255dc scheduled 15 Dec 16:30 IST | YouTube + Instagram | Grief or ghost? Comment one word 👇 |
+| 040 | Lake Natron, Tanzania: blood-red caustic lake, birds/bats found calcified and posed by photographer Nick Brandt; ~75% of lesser flamingos hatch there - built 13 Dec, title "Birds Found 'Turned to Stone' at This Blood-Red Lake" | 0e88828b-dab2-43d3-b414-58dffada690b | 2026-12-13 19:30 IST: YT uploaded zyLKLn_-74o (private until 19:30), IG reel scheduled 19:30; IG thumbnail image post 7b9a2c11-21fc-4d60-a153-ca8a84e3c129 scheduled 16 Dec 10:00 | YouTube + Instagram | Curse or chemistry? Comment one word 👇 |
 Note: the vidIQ free plan allows 3 YouTube uploads per day (resets 08:00 UTC = 13:30 IST). Publishing a scheduled YouTube draft counts as that day's upload, so publish at most 3 YouTube destinations per Pacific day.
 
 ## Series counts (GROWTH RULES; series tags in titles dropped from 7 Dec revised plan, Ep 034+ have none)
@@ -105,7 +107,7 @@ Note: the vidIQ free plan allows 3 YouTube uploads per day (resets 08:00 UTC = 1
 - Ep 021 (numbering shifted by one; the Krampus video's outro says EPISODE 020) is promised in the Krampus episode's outro: the Lead Masks case (Niterói, Brazil, 1966): two men found dead on a hill wearing lead masks ("Next: two men found dead, wearing lead masks"). Fact-check names, date and the note before scripting.
 
 ## Reserved
-- Ep 033 = Apollo 17 three lights (approved 7 Dec in another session, built on Vishal's PC runner). Ep 034-035 built by the 7 Dec daily run, Ep 036-037 by the 8 Dec run. Next free episode number: 040 (Ep 038 Phineas Gage built 9 Dec, Ep 039 Island of the Dolls built 10 Dec). Slots already taken: 7 Dec 19:30 (Ep 034 draft), 8 Dec 13:00 (Ep 035 draft), 8 Dec 19:30 (Ep 036 draft), 9 Dec 13:00 (Ep 037 draft); 6 Dec 20:45 (Ep 030), 6 Dec 23:43 (Ep 031), 7 Dec 13:00 (Ep 032); 25 Nov 22:30, 26 Nov 06:30, 26 Nov 19:30.
+- Ep 033 = Apollo 17 three lights (approved 7 Dec in another session, built on Vishal's PC runner). Ep 034-035 built by the 7 Dec daily run, Ep 036-037 by the 8 Dec run. Next free episode number: 041 (Ep 040 Lake Natron built 13 Dec); older note: 040 (Ep 038 Phineas Gage built 9 Dec, Ep 039 Island of the Dolls built 10 Dec). Slots already taken: 7 Dec 19:30 (Ep 034 draft), 8 Dec 13:00 (Ep 035 draft), 8 Dec 19:30 (Ep 036 draft), 9 Dec 13:00 (Ep 037 draft); 6 Dec 20:45 (Ep 030), 6 Dec 23:43 (Ep 031), 7 Dec 13:00 (Ep 032); 25 Nov 22:30, 26 Nov 06:30, 26 Nov 19:30.
 
 ## Idea bank (unused; pick by lane, see README content mix + scroll-stop test)
 Older ideas: Bloop follow-ups (Julia, Slow Down), Hansel and Gretel dark origin, Bradford 1858 poisoned sweets, Juliane Koepcke fall, Centralia fire (teased for Ep 017), Great Pyramid has no writing inside, room under the Sphinx (theory), Ring a Ring o' Roses myth, North Sentinel Island, Voynich manuscript, Flight 19, Ourang Medan legend, Somerton Man (named 2022), hearing your name when no one called, the Hum.
@@ -115,7 +117,7 @@ Older ideas: Bloop follow-ups (Julia, Slow Down), Hansel and Gretel dark origin,
 4 Conspiracies: MKUltra (real), Operation Northwoods (real proposal), Area 51 (admitted 2013), Moon-landing hoax claims vs evidence, Denver Airport theories, "Paul is dead", Birds Aren't Real (satire).
 5 Sci-fi but real: tardigrades survived open space, zombie-ant fungus, Boötes Void, rogue planets, Kessler syndrome, Arecibo message (1974), Voyager Golden Record, "mirror life" warning (2024), Lake Vostok.
 Follow-ups to hits (26 Nov): after Kola (Ep 015) -> Challenger Deep, Lake Vostok's sealed lake, Darvaza "Door to Hell" crater; after Gef (Ep 017) -> Clever Hans the counting horse, Kanzi the bonobo who talks with symbols, the Enfield poltergeist (claims); after Jellyfish UFO (Ep 012) -> Nimitz Tic Tac, 2024 New Jersey drone wave; after Upsweep (Ep 011) -> Julia, Slow Down (NOAA sounds).
-6 Unsolved / vanished (Max Headroom hijack used Ep 037, UVB-76 used Ep 040): Oak Island money pit, foreign accent syndrome, (Phineas Gage used Ep 038), Mike the headless chicken, Lake Natron "stone" animals.
+6 Unsolved / vanished (Lake Natron used Ep 040; Max Headroom hijack used Ep 037, UVB-76 used Ep 040): Oak Island money pit, foreign accent syndrome, (Phineas Gage used Ep 038), Mike the headless chicken, Lake Natron "stone" animals.
 
 ## Thumbnail note (26 Nov)
 - vidIQ did NOT apply YouTube thumbnails for Ep 018-020 (Studio showed auto frames mq2.jpg). Fixed by hand in YouTube Studio (also had to answer "Not made for kids", which vidIQ uploads leave blank). Check thumbnails after every vidIQ upload: a custom one shows as mqdefault.jpg?v=... in Studio.
