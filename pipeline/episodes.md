@@ -95,6 +95,7 @@ Tip: works in the built-in browser only when the pane is wide (about 750 px or m
 | gtL4L0MrKxI (Ep 052 Barreleye, planned public 25 Dec 19:30; related video Ep 012) | Cute or creepy? Comment one word 👇 | no |
 | p9Hz3JbkkSg (Ep 053 Black seadevil, postId fb9c1fa8-7015-44bd-9cb8-f525162b2902, planned public 27 Dec 19:30; related video Ep 012) | Deep or shallow? Comment one word 👇 | no |
 | p7-03UX3Mgw (Ep 054 Giant siphonophore, planned public 28 Dec 19:30; related video Ep 012) | One animal or many? Comment one word 👇 | no |
+| yV2OwGfb1zU (Ep 055 Ghost octopus, planned public 29 Dec 19:30; related video Ep 012) | Cute or creepy? Comment one word 👇 | no |
 | (Ep 014, uploaded by hand, ID not logged) | Fate… or pure luck? 👇 | yes (pinned by Vishal) |
 
 ## Built - awaiting approval
