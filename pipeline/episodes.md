@@ -105,6 +105,8 @@ Tip: works in the built-in browser only when the pane is wide (about 750 px or m
 | gorBDSnRHVA (Ep 056) | Beautiful or terrifying? Comment one word 👇 | no (live 30 Dec 19:30 IST) |
 | U8FLeldRW6c (Ep 057) | Alien probe or space junk? Comment one word 👇 | no (live 31 Dec 19:30 IST) |
 | MR5_yyJznrY (Ep 058 purple orb; related video Ep 012) | Touch it or run? Comment one word 👇 | no (live 1 Jan 19:30 IST) |
+| 8oJCwMhASsU (Ep 059 Arrokoth; related video Ep 015) | Snowman or pancake? Comment one word 👇 | no (live 2 Jan 19:30 IST) |
+| oPTwJ4dyN4I (Ep 060 yellow brick road; related video Ep 015) | Built road or natural? Comment one word 👇 | no (live 3 Jan 19:30 IST) |
 
 ## Built - awaiting approval
 | Ep | Topic | postId | Planned slot | Platforms | Pinned-comment question |
